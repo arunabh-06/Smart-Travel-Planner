@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Travel Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 Pro Smart Travel Planner</h1>
+        <p>Data-driven itineraries for your next Indian adventure.</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <form method="POST" action="/">
+                <div class="form-group">
+                    <label for="state">Select Destination State:</label>
+                    <select name="state" id="state" required>
+                        <option value="" disabled selected>Choose a State...</option>
+                        {% for state in states %}
+                            <option value="{{ state }}">{{ state }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="days">Number of Days:</label>
+                    <input type="number" name="days" id="days" min="1" max="14" value="3" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Budget Preference:</label>
+                    <select name="budget" id="budget">
+                        <option value="Any" selected>Any Budget</option>
+                        <option value="Cheap">Cheap</option>
+                        <option value="Mid-range">Mid-range</option>
+                        <option value="Expensive">Expensive</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Primary Interest:</label>
+                    <select name="category" id="category">
+                        <option value="Mix of Everything" selected>Mix of Everything</option>
+                        <option value="Nature">Nature</option>
+                        <option value="Heritage">Heritage</option>
+                        <option value="Religious">Religious</option>
+                        <option value="Food">Food</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="generate-btn">🚀 Generate My Itinerary</button>
+            </form>
+        </section>
+
+        {% if itinerary %}
+        <section class="results-section">
+            <h2>Your {{ num_days }}-Day Trip to {{ target_state }}</h2>
+            
+            <div class="itinerary-grid">
+                {% for day, places in itinerary.items() %}
+                <div class="day-card">
+                    <h3>📅 Day {{ day }}</h3>
+                    <div class="places-list">
+                        {% for place in places %}
+                        <div class="place-item">
+                            <h4>📍 {{ place.Specific_Spot }} <span class="city-tag">({{ place.City }})</span></h4>
+                            <p class="rating">⭐ {{ place.Rating }}/5.0 | 🏷️ {{ place.Category }}</p>
+                            <p class="desc">{{ place.Description }}</p>
+                            <p class="dish">🍽️ <strong>Must Try:</strong> {{ place.Famous_Dish }}</p>
+                            
+                            <div class="hotel-action">
+                                <a href="https://www.google.com/maps/search/Hotels+and+Hostels+near+{{ place.Specific_Spot }},+{{ place.City }}" target="_blank" class="book-btn">
+                                    🏨 Find Hotels & Book
+                                </a>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+    </main>
+
+</body>
+</html>

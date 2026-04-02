@@ -1,0 +1,859 @@
+State,City,Specific_Spot,Category,Price_Level,Rating,Description,Famous_Dish
+Andhra Pradesh,Tirupati,Tirumala Venkateswara Temple,Religious,Cheap,5.0,World's richest and most visited Hindu temple.,Tirupati Laddu
+Andhra Pradesh,Nandyal,Srisailam Mallikarjuna Swamy,Religious,Cheap,5.0,One of the 12 sacred Jyotirlingas of Lord Shiva.,Pulihora
+Andhra Pradesh,Vijayawada,Kanaka Durga Temple,Religious,Cheap,4.9,Hilltop temple dedicated to Goddess Durga.,Sweet Pongal
+Andhra Pradesh,Visakhapatnam,Simhachalam Temple,Religious,Cheap,4.9,11th-century temple of Varaha Narasimha.,Tamarind Rice
+Andhra Pradesh,Sri Sathya Sai,Lepakshi Veerabhadra Temple,Religious,Cheap,4.9,Famous for the hanging pillar and giant Nandi.,Andhra Thali
+Andhra Pradesh,Tirupati,Sri Kalahasti Temple,Religious,Cheap,4.8,Ancient Shiva temple known for Vayu Linga.,Vada
+Andhra Pradesh,Chittoor,Kanipakam Vinayaka Temple,Religious,Cheap,4.8,Famous water-shrine of Lord Ganesha.,Modak
+Andhra Pradesh,Nandyal,Ahobilam Temple Complex,Religious,Mid-range,4.8,Nine shrines dedicated to Lord Narasimha.,South Indian Meals
+Andhra Pradesh,Kakinada,Annavaram Satyanarayana,Religious,Cheap,4.8,Famous hilltop temple on Ratnagiri hill.,Annavaram Prasadam
+Andhra Pradesh,Nandyal,Yaganti Uma Maheshwara,Religious,Cheap,4.8,Growing Nandi statue and ancient caves.,Mirchi Bajji
+Andhra Pradesh,Nandyal,Mahanandi Temple,Religious,Cheap,4.7,Ancient Shiva temple with crystal clear pools.,Andhra Meals
+Andhra Pradesh,Srikakulam,Arasavalli Sun Temple,Religious,Cheap,4.7,One of the rare 7th-century Sun temples.,Poornalu
+Andhra Pradesh,Konaseema,Antarvedi Narasimha Temple,Religious,Cheap,4.7,Beautiful temple where Godavari meets the sea.,Putharekulu
+Andhra Pradesh,Guntur,Mangalagiri Panakala Temple,Religious,Cheap,4.7,Temple where the deity is offered jaggery water.,Panakam
+Andhra Pradesh,East Godavari,Draksharamam Bhimeswara,Religious,Cheap,4.7,One of the Pancharama Kshetras.,Bobbatlu
+Andhra Pradesh,YSR Kadapa,Vontimitta Kodandarama Temple,Religious,Cheap,4.6,Historic temple with single-stone architecture.,Rava Ladoo
+Andhra Pradesh,Nellore,Penchalakona Temple,Religious,Cheap,4.6,Scenic temple nestled in the forest hills.,Nellore Chepala Pulusu
+Andhra Pradesh,Srikakulam,Srikurmam Temple,Religious,Cheap,4.6,The only temple dedicated to Kurma Avatar.,Prasadam
+Andhra Pradesh,Kurnool,Mantralayam,Religious,Cheap,4.8,Sacred burial place of Sri Raghavendra Swamy.,Temple Meals
+Andhra Pradesh,Vijayawada,Amaravati Amareswara Temple,Religious,Cheap,4.7,Ancient Shiva temple on the banks of Krishna.,Kaja
+Andhra Pradesh,Alluri Raju,Borra Caves,Nature,Mid-range,4.9,Million-year-old deep limestone stalactite caves.,Bamboo Chicken
+Andhra Pradesh,Alluri Raju,Araku Valley,Nature,Mid-range,4.9,Breathtaking hill station with coffee plantations.,Araku Coffee
+Andhra Pradesh,YSR Kadapa,Gandikota (Grand Canyon),Nature,Cheap,4.9,Massive gorge formed by the Penna river.,Rayalaseema Ragi Mudde
+Andhra Pradesh,Nandyal,Belum Caves,Nature,Mid-range,4.9,India's second longest cave system.,Spicy Natu Kodi
+Andhra Pradesh,Visakhapatnam,Rushikonda Beach,Nature,Cheap,4.8,Blue Flag certified pristine sandy beach.,Seafood Fry
+Andhra Pradesh,Alluri Raju,Lambasingi,Nature,Cheap,4.8,The Kashmir of AP known for zero-degree winters.,Strawberry / Tea
+Andhra Pradesh,Tirupati,Talakona Waterfalls,Nature,Cheap,4.8,Highest waterfall in AP located deep in forests.,Forest Honey / Snacks
+Andhra Pradesh,East Godavari,Papikondalu National Park,Nature,Expensive,4.8,Scenic Godavari river gorge and boat cruise.,River Fish Curry
+Andhra Pradesh,Annamayya,Horsley Hills,Nature,Mid-range,4.8,Cool serene hill station with eucalyptus trees.,Chicken Pakoda
+Andhra Pradesh,Kakinada,Coringa Wildlife Sanctuary,Nature,Cheap,4.7,Second largest mangrove forest in India.,Kakinada Kaja
+Andhra Pradesh,Visakhapatnam,Yarada Beach,Nature,Cheap,4.7,Quiet golden sand beach surrounded by hills.,Roasted Corn
+Andhra Pradesh,Eluru,Kolleru Lake Bird Sanctuary,Nature,Cheap,4.6,One of the largest freshwater lakes in India.,Prawn Curry
+Andhra Pradesh,Tirupati,Pulicat Lake Sanctuary,Nature,Cheap,4.6,Second largest brackish water lagoon.,Seafood
+Andhra Pradesh,Bapatla,Suryalanka Beach,Nature,Cheap,4.6,Popular weekend beach getaway with flat sands.,Fish Tikka
+Andhra Pradesh,ASR District,Katiki Waterfalls,Nature,Cheap,4.7,Stunning waterfall accessible by an offroad jeep.,Bamboo Biryani
+Andhra Pradesh,Nellore,Mypadu Beach,Nature,Cheap,4.5,Uncrowded coastline with golden sands.,Nellore Dosa
+Andhra Pradesh,Srikakulam,Kalingapatnam Beach,Nature,Cheap,4.5,Scenic estuary where Vamsadhara river meets sea.,Crab Curry
+Andhra Pradesh,Kurnool,Oravakallu Rock Garden,Nature,Cheap,4.6,Natural silica and quartz rock formations.,Spicy Egg Bonda
+Andhra Pradesh,NTR District,Bhavani Island,Nature,Mid-range,4.6,Massive river island on the Krishna river.,Punugulu
+Andhra Pradesh,Prakasam,Vodarevu Beach,Nature,Cheap,4.5,Calm and relaxing beach lined with coconut trees.,Cashew Snacks
+Andhra Pradesh,Visakhapatnam,INS Kursura Submarine Museum,Heritage,Cheap,4.9,Authentic decommissioned submarine on the beach.,Murmura Chaat
+Andhra Pradesh,Guntur,Amaravati Stupa,Heritage,Cheap,4.8,Ancient Buddhist stupa and archaeological ruins.,Gongura Pachadi
+Andhra Pradesh,Palnadu,Nagarjunakonda Ruins,Heritage,Mid-range,4.8,Island museum with 2nd-century Buddhist relics.,Veg Meals
+Andhra Pradesh,Tirupati,Chandragiri Fort,Heritage,Cheap,4.7,11th-century fort of the Vijayanagara empire.,Pulihora
+Andhra Pradesh,Guntur,Undavalli Caves,Heritage,Cheap,4.7,Monolithic 7th-century rock-cut cave temples.,Mirchi Bajji
+Andhra Pradesh,NTR District,Kondapalli Fort,Heritage,Cheap,4.6,Historic fort famous for handmade wooden toys.,Sweet Kaja
+Andhra Pradesh,Kurnool,Konda Reddy Buruju,Heritage,Cheap,4.6,Iconic historical watchtower in Kurnool city.,Kurnool Kheema
+Andhra Pradesh,Anantapur,Gooty Fort,Heritage,Cheap,4.6,One of the oldest hill forts in Andhra Pradesh.,Rayalaseema Biryani
+Andhra Pradesh,Sri Sathya Sai,Penukonda Fort,Heritage,Cheap,4.6,Second capital of the Vijayanagara Empire.,Uggani Bajji
+Andhra Pradesh,Vizianagaram,Bobbili Fort,Heritage,Cheap,4.5,Historical palace of the Bobbili kings.,Bobbili Veena (Craft)
+Andhra Pradesh,Visakhapatnam,Thotlakonda Buddhist Complex,Heritage,Cheap,4.7,Ancient Buddhist monastery on a coastal hill.,Coconut Water
+Andhra Pradesh,Visakhapatnam,Bojjannakonda Caves,Heritage,Cheap,4.6,Buddhist rock-cut caves and stupas.,Local Snacks
+Andhra Pradesh,Kurnool,Adoni Fort,Heritage,Cheap,4.5,Massive ruined fort spanning five rocky hills.,Ragi Sangati
+Andhra Pradesh,Annamayya,Gurramkonda Fort,Heritage,Cheap,4.5,500-year-old fort with a rich layered history.,Palli Chutney
+Andhra Pradesh,Palnadu,Kondaveedu Fort,Heritage,Cheap,4.6,Stunning hilltop fort accessible via scenic ghats.,Guntur Idli
+Andhra Pradesh,Kakinada,Subbayya Gari Hotel,Food,Mid-range,4.9,Legendary traditional Andhra vegetarian meals.,Butta Bhojanam (Thali)
+Andhra Pradesh,Vijayawada,Ramayya Mess,Food,Mid-range,4.8,Iconic spot for authentic and spicy Andhra food.,Andhra Meals
+Andhra Pradesh,Vijayawada,Babai Hotel,Food,Cheap,4.8,Historic 80-year-old tiffin center.,Babai Idli with Butter
+Andhra Pradesh,Visakhapatnam,Venkatadri Vantillu,Food,Cheap,4.7,Extremely famous for its signature sponge dosas.,Sponge Dosa
+Andhra Pradesh,Visakhapatnam,Raju Gari Dhaba,Food,Mid-range,4.7,Beachside dhaba known for coastal delicacies.,Prawns Fry / Fish Curry
+Andhra Pradesh,Visakhapatnam,Sri Sairam Parlour,Food,Cheap,4.6,Highly rated pure vegetarian South Indian food.,Filter Coffee / Vada
+Andhra Pradesh,Guntur,Nati Kodi Eateries,Food,Mid-range,4.7,Spicy rural-style chicken curries of Guntur.,Guntur Nati Kodi Pulusu
+Arunachal Pradesh,Tawang,Tawang Monastery,Religious,Cheap,5.0,Largest Buddhist monastery in India - highly sacred.,Butter Tea / Thukpa
+Arunachal Pradesh,Namsai,Golden Pagoda (Kongmu Kham),Religious,Cheap,4.9,Stunning Burmese-style Buddhist temple complex.,Khao Suey
+Arunachal Pradesh,Lohit,Parshuram Kund,Religious,Cheap,4.9,Holy pilgrimage site on the Brahmaputra plateau.,Local Fruits / Tea
+Arunachal Pradesh,Dirang,Thupsung Dhargye Ling,Religious,Cheap,4.9,Beautiful modern monastery overlooking the valley.,Momos
+Arunachal Pradesh,Tawang,Urgelling Monastery,Religious,Cheap,4.8,Birthplace of the 6th Dalai Lama.,Tsampa
+Arunachal Pradesh,Mechuka,Samten Yongcha Monastery,Religious,Cheap,4.8,400-year-old ancient monastery on a hilltop.,Millet Beer (Apong)
+Arunachal Pradesh,West Kameng,Bomdila Monastery,Religious,Cheap,4.8,Prominent center of the Mahayana Buddhist sect.,Tibetan Bread
+Arunachal Pradesh,Rupa,Chillipam Monastery,Religious,Cheap,4.8,Intricate monastery hidden in the dense hills.,Maggi / Tea
+Arunachal Pradesh,Zemithang,Gorsam Chorten,Religious,Cheap,4.7,Massive 12th-century stupa resembling Boudhanath.,Yak Meat / Rice
+Arunachal Pradesh,Lower Siang,Malinithan Temple Ruins,Religious,Cheap,4.7,Ancient Hindu temple ruins with intricate carvings.,Smoked Pork
+Arunachal Pradesh,West Siang,Akasiganga Temple,Religious,Cheap,4.6,Sacred Shakti Peeth with a holy waterfall.,Boiled Veggies
+Arunachal Pradesh,Tawang,Sela Pass & Sela Lake,Nature,Mid-range,5.0,Frozen lake and high altitude pass at 13700 ft.,Maggi / Hot Coffee
+Arunachal Pradesh,Lower Subansiri,Ziro Valley,Nature,Mid-range,5.0,UNESCO-nominated valley home to the Apatani tribe.,Bamboo Shoots
+Arunachal Pradesh,Tawang,Madhuri Lake (Shonga-tser),Nature,Mid-range,4.9,Pristine lake formed by an earthquake - surrounded by peaks.,Thukpa
+Arunachal Pradesh,Changlang,Namdapha National Park,Nature,Expensive,4.9,Biodiverse rainforest and tiger reserve.,Bamboo Cooked Rice
+Arunachal Pradesh,Shi Yomi,Mechuka Valley,Nature,Mid-range,4.9,Surreal valley close to the Tibetan border.,Smoked Fish
+Arunachal Pradesh,Anjaw,Dong Valley,Nature,Mid-range,4.9,First place in India to receive the morning sunrise.,Black Tea
+Arunachal Pradesh,Tawang,Nuranang Falls (Bong Bong),Nature,Cheap,4.8,Massive and spectacular 100-meter waterfall.,Boiled Corn
+Arunachal Pradesh,West Kameng,Sangti Valley,Nature,Cheap,4.8,Picturesque valley known for black-necked cranes.,Fresh Apples / Momos
+Arunachal Pradesh,West Kameng,Eaglenest Wildlife Sanctuary,Nature,Mid-range,4.8,A globally renowned hotspot for rare bird watching.,Packed Camp Food
+Arunachal Pradesh,Pakke Kessang,Pakke Tiger Reserve,Nature,Mid-range,4.8,Pristine forest protecting tigers and hornbills.,Traditional Tribal Thali
+Arunachal Pradesh,Lower Subansiri,Talle Valley Sanctuary,Nature,Mid-range,4.8,Dense alpine forest ideal for hardcore trekking.,Rice Beer
+Arunachal Pradesh,Tawang,Gorichen Peak Base,Nature,Expensive,4.8,Trekking base for the highest peak in the state.,Energy Bars / Soups
+Arunachal Pradesh,Tawang,PT Tso Lake,Nature,Mid-range,4.7,Frozen scenic high-altitude lake near Tawang.,Butter Tea
+Arunachal Pradesh,Upper Siang,Mouling National Park,Nature,Mid-range,4.7,Untouched wilderness in the deep Siang valley.,Pork with Bamboo
+Arunachal Pradesh,Lower Dibang,Mehao Wildlife Sanctuary,Nature,Cheap,4.6,Dense virgin forests surrounding the Mehao lake.,Local Rice Dishes
+Arunachal Pradesh,Tawang,Jaswant Garh War Memorial,Heritage,Cheap,4.9,Memorial for the legendary 1962 war hero.,Canteen Samosa/Tea
+Arunachal Pradesh,Tawang,Tawang War Memorial,Heritage,Cheap,4.8,40-foot high multi-hued memorial for Indian soldiers.,Soup
+Arunachal Pradesh,Jairampur,World War II Cemetery,Heritage,Cheap,4.8,Historic cemetery of allied soldiers from WWII.,Simple Thali
+Arunachal Pradesh,West Kameng,Dirang Dzong,Heritage,Cheap,4.7,Ancient tribal fort protecting the Dirang valley.,Chura Sabji
+Arunachal Pradesh,Tawang,Namkha Chu War Memorial,Heritage,Cheap,4.7,Deep valley memorial site of the 1962 war.,Ration Food
+Arunachal Pradesh,Itanagar,Ita Fort,Heritage,Cheap,4.6,14th-century fort built entirely of bricks.,Pork Apong
+Arunachal Pradesh,Lower Dibang,Bhismaknagar Fort,Heritage,Cheap,4.6,8th-century archaeological ruins of the Chutiya kingdom.,Smoked Meat
+Arunachal Pradesh,Itanagar,State Museum,Heritage,Cheap,4.6,Excellent showcase of Arunachal's tribal artifacts.,Coffee
+Arunachal Pradesh,Tawang,Chakzam Bridge,Heritage,Cheap,4.8,600-year-old iron chain suspension bridge.,Local Sweets
+Arunachal Pradesh,Tawang,Dharma Coffee House,Food,Mid-range,4.8,Best cafe in Tawang with an authentic vibe.,Cappuccino / Pastry
+Arunachal Pradesh,Ziro,Woodland Restaurant,Food,Mid-range,4.7,Famous for authentic Apatani tribal cuisine.,Silkworm / Bamboo Pork
+Arunachal Pradesh,Tawang,Dragon Restaurant,Food,Cheap,4.7,Popular spot for traditional Monpa food.,Churpi (Yak Cheese)
+Arunachal Pradesh,Bomdila,The Himalayan Cafe,Food,Mid-range,4.6,Cozy cafe perfect for a stopover in Bomdila.,Momos / Noodles
+Assam,Guwahati,Kamakhya Temple,Religious,Cheap,5.0,Highly revered Shakti Peeth on Nilachal Hill.,Temple Prasad
+Assam,Majuli,Auniati Satra,Religious,Cheap,4.9,Primary center of Assamese Vaishnavite culture.,Pitha
+Assam,Majuli,Kamalabari Satra,Religious,Cheap,4.9,Historic monastery known for art and classical studies.,Laru (Sweet)
+Assam,Tinsukia,Tilinga Mandir (Bell Temple),Religious,Cheap,4.9,Shiva temple covered in thousands of brass bells.,Coconut / Sweets
+Assam,Guwahati,Umananda Temple,Religious,Cheap,4.8,Shiva temple on the world's smallest river island.,Tea / Snacks
+Assam,Sivasagar,Siva Doul,Religious,Cheap,4.8,One of the tallest ancient Shiva temples in India.,Assamese Thali
+Assam,Hajo,Hayagriva Madhava Temple,Religious,Cheap,4.8,Sacred to both Hindus and Buddhists.,Prasad
+Assam,Hajo,Powa Mecca,Religious,Cheap,4.8,Revered mosque built with soil from Mecca.,Biryani
+Assam,Golaghat,Sri Sri Athkheliya Namghar,Religious,Cheap,4.8,Highly sacred prayer hall of the region.,Gram / Fruits
+Assam,Guwahati,Navagraha Temple,Religious,Cheap,4.7,Ancient temple of the nine celestial bodies.,Peda
+Assam,Guwahati,Vashistha Ashram,Religious,Cheap,4.7,Ancient ashram with a stream on the city outskirts.,Sabji / Roti
+Assam,Tezpur,Mahabhairav Temple,Religious,Cheap,4.7,Historic Shiva temple established by King Bana.,Milk Prasad
+Assam,Golaghat,Kaziranga National Park,Nature,Expensive,5.0,World-famous home to the one-horned rhinoceros.,Assamese Duck Curry
+Assam,Majuli,Majuli River Island,Nature,Mid-range,5.0,Largest river island - stunning landscapes and culture.,Purang Apin (Rice)
+Assam,Baksa,Manas National Park,Nature,Expensive,4.9,UNESCO site known for tigers and golden langurs.,Jungle Camp Food
+Assam,Sonitpur,Nameri National Park,Nature,Mid-range,4.8,Excellent for bird watching and river rafting.,Masor Tenga (Fish)
+Assam,Tinsukia,Dibru-Saikhowa National Park,Nature,Mid-range,4.8,Biosphere reserve known for feral horses and birds.,Pork Curry
+Assam,Morigaon,Pobitora Wildlife Sanctuary,Nature,Mid-range,4.8,Holds the highest density of rhinos in the world.,Fish Tenga
+Assam,Dima Hasao,Haflong Hill Station,Nature,Mid-range,4.8,Assam's only hill station - known as Switzerland of the East.,Bamboo Shoot Pork
+Assam,Dibrugarh,Dehing Patkai National Park,Nature,Mid-range,4.8,The Amazon of the East - dense evergreen rainforest.,Smoked Duck
+Assam,Jorhat,Hollongapar Gibbon Sanctuary,Nature,Cheap,4.8,Home to India's only ape - the Hoolock Gibbon.,Rice and Dal
+Assam,Darrang,Orang National Park,Nature,Mid-range,4.7,Often called mini-Kaziranga - located on Brahmaputra shores.,Local Fish
+Assam,Dima Hasao,Panimoor Waterfalls,Nature,Cheap,4.7,Majestic cascading waterfalls on the Kopili river.,Picnic Food
+Assam,Guwahati,Deepor Beel,Nature,Cheap,4.7,Permanent freshwater lake and bird sanctuary.,Fried Fish
+Assam,Kamrup,Chandubi Lake,Nature,Cheap,4.6,Earthquake-born lake ideal for serene boating and camping.,Campfire Barbecue
+Assam,Dima Hasao,Jatinga Village,Nature,Cheap,4.6,World-famous for the mysterious bird suicide phenomenon.,Dimasa Tribal Food
+Assam,Dima Hasao,Umrangso,Nature,Cheap,4.6,Undiscovered serene town near a massive dam and lake.,Local Thali
+Assam,Golaghat,Kakochang Waterfalls,Nature,Cheap,4.6,Hidden waterfall surrounded by tea and rubber estates.,Spicy Chicken
+Assam,Sivasagar,Rang Ghar,Heritage,Cheap,4.8,Asia's oldest surviving amphitheater (Ahom Dynasty).,Pitha
+Assam,Sivasagar,Talatal Ghar,Heritage,Cheap,4.8,Majestic underground palace architecture of Ahoms.,Assamese Thali
+Assam,Charaideo,Charaideo Maidam,Heritage,Cheap,4.8,The pyramids of Assam; burial grounds of Ahom kings.,Rice Beer
+Assam,Goalpara,Surya Pahar,Heritage,Cheap,4.8,Massive uncrowded site of Hindu - Jain - and Buddhist ruins.,Sugarcane Juice
+Assam,Tinsukia,Digboi Centenary Museum,Heritage,Cheap,4.8,Site of the oldest operating oil well in the world.,Tea/Coffee
+Assam,Tezpur,Agnigarh,Heritage,Cheap,4.7,Mythological fortress offering panoramic views of Brahmaputra.,Chira Doi
+Assam,Guwahati,Assam State Museum,Heritage,Cheap,4.7,Rich collection of regional history and tribal culture.,Luchi Tarkari
+Assam,Kamrup,Madan Kamdev,Heritage,Cheap,4.7,Ancient temple ruins often called the Khajuraho of Assam.,Local Sweets
+Assam,Jorhat,Tocklai Tea Research Institute,Heritage,Mid-range,4.7,The oldest and largest tea research station globally.,Premium Assam Tea
+Assam,Sualkuchi,Sualkuchi Silk Village,Heritage,Mid-range,4.8,The Manchester of Assam known for Muga silk weaving.,Fish Curry
+Assam,Guwahati,Paradise Restaurant,Food,Expensive,4.8,Legendary restaurant serving the ultimate Parampara Thali.,Parampara Thali
+Assam,Guwahati,Khorikaa Restaurant,Food,Mid-range,4.7,Famous for authentic traditional Assamese cuisine.,Smoked Pork/Fish
+Assam,Guwahati,Gam's Delicacy,Food,Mid-range,4.7,Top-rated spot for ethnic tribal Mishing cuisine.,Duck Meat Curry
+Assam,Guwahati,Missing Kitchen,Food,Mid-range,4.6,Traditional delicacies at reasonable prices.,Pork with Bamboo Shoot
+Bihar,Bodh Gaya,Mahabodhi Temple,Religious,Cheap,5.0,UNESCO site where Lord Buddha attained enlightenment.,Khaja / Sattu
+Bihar,Patna,Takht Sri Patna Sahib,Religious,Cheap,5.0,Birthplace of the 10th Sikh Guru - Guru Gobind Singh.,Langar
+Bihar,Gaya,Vishnupad Temple,Religious,Cheap,4.8,Ancient Hindu temple dedicated to Lord Vishnu.,Tilkut
+Bihar,Rajgir,Vishwa Shanti Stupa,Religious,Cheap,4.8,White peace pagoda situated on Ratnagiri hill.,Khaja
+Bihar,Vaishali,Relic Stupa of Buddha,Religious,Cheap,4.7,Contains one of the eight original ashes of Buddha.,Litti Chokha
+Bihar,Patna,Mahavir Mandir,Religious,Cheap,4.7,One of the holiest Hanuman temples in India.,Naivedyam Ladoo
+Bihar,Pawapuri,Jal Mandir,Religious,Cheap,4.8,Sacred Jain temple in the middle of a lotus tank.,Sattu Paratha
+Bihar,Sitamarhi,Janaki Sthan,Religious,Cheap,4.7,Mythological birthplace of Goddess Sita.,Malpua
+Bihar,Munger,Chandika Sthan,Religious,Cheap,4.6,Famous Shakti Peeth on the banks of the Ganges.,Pedakiya
+Bihar,Darbhanga,Shyama Mai Temple,Religious,Cheap,4.7,Kali temple built on the pyres of the royal family.,Makhana Kheer
+Bihar,Rajgir,Griddhakuta Peak,Religious,Cheap,4.8,Vulture's Peak where Buddha gave many sermons.,Thekua
+Bihar,West Champaran,Valmiki Tiger Reserve,Nature,Mid-range,4.8,Bihar's only national park - deep in the Himalayas.,Bamboo Shoot Curry
+Bihar,Rajgir,Rajgir Glass Bridge,Nature,Mid-range,4.7,Thrilling transparent bridge over the forest canopy.,Chana Ghugni
+Bihar,Kaimur,Karkat Waterfall,Nature,Cheap,4.7,Stunning natural cascade surrounded by forests.,Sattu
+Bihar,Rohtas,Tutla Bhawani Waterfall,Nature,Cheap,4.6,Scenic waterfall dropping into a deep gorge.,Litti Chokha
+Bihar,Nalanda,Ghora Katora Lake,Nature,Cheap,4.7,Peaceful lake surrounded by mountains - boating allowed.,Roasted Makhana
+Bihar,Begusarai,Kanwar Lake Bird Sanctuary,Nature,Cheap,4.5,Asia's largest freshwater oxbow lake.,Fish Curry
+Bihar,Gaya,Kakolat Waterfall,Nature,Cheap,4.6,Famous natural waterfall and popular picnic spot.,Sattu Drink
+Bihar,Bhagalpur,Vikramshila Gangetic Dolphin Sanctuary,Nature,Mid-range,4.8,Safe haven for the endangered Ganges river dolphin.,Katla Fish
+Bihar,Nalanda,Ruins of Nalanda University,Heritage,Cheap,4.9,UNESCO site - ancient center of higher learning.,Khaja
+Bihar,Rajgir,Cyclopean Wall,Heritage,Cheap,4.7,40 km long ancient stone wall built by Mauryans.,Thekua
+Bihar,Sasaram,Sher Shah Suri Tomb,Heritage,Cheap,4.8,Magnificent red sandstone mausoleum in a lake.,Mutton Kebabs
+Bihar,Patna,Golghar,Heritage,Cheap,4.6,Massive granary with a panoramic view of the Ganges.,Litti Chokha
+Bihar,Vaishali,Ashokan Pillar,Heritage,Cheap,4.8,Perfectly preserved pillar with a single lion capital.,Peda
+Bihar,Patna,Bihar Museum,Heritage,Cheap,4.8,World-class museum showcasing ancient Indian history.,Bihari Thali
+Bihar,Rohtas,Rohtasgarh Fort,Heritage,Cheap,4.6,Ancient hilltop fort tied to King Harishchandra.,Sattu Paratha
+Bihar,Munger,Munger Fort,Heritage,Cheap,4.5,Historic fort with a rich medieval and British past.,Dal Pitha
+Bihar,Bhagalpur,Vikramshila Ruins,Heritage,Cheap,4.7,Ancient Buddhist university established by King Dharmapala.,Fish Curry
+Bihar,Patna,Bansi Vihar,Food,Cheap,4.7,Legendary spot for South Indian food in Patna.,Masala Dosa
+Bihar,Patna,Pind Balluchi,Food,Expensive,4.6,Revolving restaurant offering great city views.,Bihari Kebab
+Chhattisgarh,Dongargarh,Bamleshwari Temple,Religious,Cheap,4.9,Highly revered hilltop temple accessible by ropeway.,Prasad / Chila
+Chhattisgarh,Dantewada,Danteshwari Temple,Religious,Cheap,4.9,14th-century Shakti Peeth in the Bastar region.,Mahua Drink
+Chhattisgarh,Ratanpur,Mahamaya Temple,Religious,Cheap,4.8,Ancient Shakti Peeth established by Kalachuri kings.,Muthia
+Chhattisgarh,Rajim,Rajiv Lochan Temple,Religious,Cheap,4.8,8th-century Vishnu temple at the Triveni Sangam.,Fara
+Chhattisgarh,Sirpur,Lakshmana Temple,Religious,Cheap,4.8,Exquisite 7th-century brick temple dedicated to Vishnu.,Sabudana Khichdi
+Chhattisgarh,Bhoramdeo,Bhoramdeo Temple,Religious,Cheap,4.8,The Khajuraho of Chhattisgarh with erotic sculptures.,Chila
+Chhattisgarh,Raipur,Hatkeshwar Mahadev Temple,Religious,Cheap,4.6,Ancient Shiva temple on the banks of Kharun river.,Khurma
+Chhattisgarh,Bastar,Chitrakote Waterfalls,Nature,Cheap,5.0,The Niagara Falls of India on the Indravati river.,Bastar Beer (Salphi)
+Chhattisgarh,Bastar,Tirathgarh Waterfalls,Nature,Cheap,4.9,Stunning block waterfall dropping in multiple cascades.,Chapda Chutney
+Chhattisgarh,Bastar,Kanger Valley National Park,Nature,Mid-range,4.9,Dense forests - caves - and home to the Bastar Hill Myna.,Bamboo Shoot Curry
+Chhattisgarh,Bastar,Kotumsar Caves,Nature,Mid-range,4.8,Deep subterranean limestone caves with blind fish.,Local Tribal Food
+Chhattisgarh,Mahasamund,Barnawapara Wildlife Sanctuary,Nature,Mid-range,4.7,Rich wildlife including leopards - sloths - and bisons.,Muthia
+Chhattisgarh,Mungeli,Achanakmar Tiger Reserve,Nature,Expensive,4.8,Dense Sal forests linked to the Kanha-Achanakmar corridor.,Dubki Kadi
+Chhattisgarh,Surajpur,Tamor Pingla Wildlife Sanctuary,Nature,Mid-range,4.6,Untouched forests known for wild elephants and tigers.,Bara
+Chhattisgarh,Mainpat,Mainpat Hill Station,Nature,Cheap,4.7,The Shimla of Chhattisgarh - home to Tibetan refugees.,Momos / Thukpa
+Chhattisgarh,Koriya,Amrit Dhara Waterfall,Nature,Cheap,4.6,Scenic waterfall on the Hasdeo river.,Chila
+Chhattisgarh,Dhamtari,Gangrel Dam,Nature,Mid-range,4.7,Massive dam offering water sports and island resorts.,Fish Curry
+Chhattisgarh,Sirpur,Sirpur Archaeological Ruins,Heritage,Cheap,4.8,Ancient Buddhist monasteries and Hindu temple ruins.,Khurma
+Chhattisgarh,Surguja,Ramgarh and Sita Bengra Caves,Heritage,Cheap,4.7,Ancient rock-cut theater and caves tied to Ramayana.,Fara
+Chhattisgarh,Raipur,Mahant Ghasidas Memorial Museum,Heritage,Cheap,4.6,Rich collection of tribal artifacts and ancient statues.,Bara
+Chhattisgarh,Bilaspur,Malhar Ruins,Heritage,Cheap,4.6,Ancient town with ruins dating from 1000 BC.,Bafauri
+Chhattisgarh,Raipur,Gadh Kalewa,Food,Cheap,4.8,Best place to experience authentic Chhattisgarhi cuisine.,Chila / Fara / Muthia
+Delhi,New Delhi,Akshardham Temple,Religious,Cheap,5.0,Massive intricately carved Hindu temple complex.,Temple Thali
+Delhi,New Delhi,Gurudwara Bangla Sahib,Religious,Cheap,5.0,Serene Sikh shrine with a massive holy sarovar.,Langar
+Delhi,Old Delhi,Jama Masjid,Religious,Cheap,4.8,India's largest mosque built by Shah Jahan.,Seekh Kebab
+Delhi,New Delhi,Lotus Temple,Religious,Cheap,4.8,Bahá'í House of Worship shaped like a giant lotus.,None
+Delhi,New Delhi,Sri Kilkari Baba Bhairav Nath,Religious,Cheap,4.6,Unique temple where alcohol is offered to the deity.,Prasad
+Delhi,Chhatarpur,Chhatarpur Temple Complex,Religious,Cheap,4.7,Sprawling temple complex dedicated to Goddess Katyayani.,Chole Bhature
+Delhi,New Delhi,Sacred Heart Cathedral,Religious,Cheap,4.7,Striking colonial-era Roman Catholic church.,Bakery Items
+Delhi,New Delhi,Lodhi Gardens,Nature,Cheap,4.9,Lush historical park with 15th-century Mughal tombs.,Picnic Snacks
+Delhi,New Delhi,Sunder Nursery,Nature,Mid-range,4.9,16th-century heritage park with organic markets.,Artisanal Coffee
+Delhi,New Delhi,Garden of Five Senses,Nature,Mid-range,4.6,Themed park designed to stimulate all sensory experiences.,Cocktails / Pizza
+Delhi,Hauz Khas,Deer Park,Nature,Cheap,4.6,Large green lung of South Delhi with roaming deer.,Momos
+Delhi,Okhla,Okhla Bird Sanctuary,Nature,Cheap,4.5,Haven for migratory birds on the Yamuna river.,Tea/Snacks
+Delhi,Old Delhi,Red Fort (Lal Qila),Heritage,Cheap,4.9,Massive Mughal fortress and site of Independence Day.,Chaat
+Delhi,New Delhi,Qutub Minar,Heritage,Cheap,4.9,UNESCO site - a towering 73-meter brick minaret.,Kulfi
+Delhi,New Delhi,Humayun's Tomb,Heritage,Cheap,4.9,Precursor to the Taj Mahal - stunning Persian architecture.,Kebabs
+Delhi,New Delhi,India Gate,Heritage,Cheap,4.8,Iconic war memorial arch surrounded by lawns.,Ice Cream
+Delhi,New Delhi,Rashtrapati Bhavan,Heritage,Cheap,4.8,The grand presidential estate and Mughal Gardens.,None
+Delhi,New Delhi,Safdarjung Tomb,Heritage,Cheap,4.7,Beautiful marble and sandstone mausoleum.,Street Food
+Delhi,Mehrauli,Mehrauli Archaeological Park,Heritage,Cheap,4.8,Over 100 historical monuments scattered in a forest.,Parantha
+Delhi,New Delhi,Jantar Mantar,Heritage,Cheap,4.6,18th-century astronomical observatory.,Bhel Puri
+Delhi,Old Delhi,Paranthe Wali Gali,Food,Cheap,4.8,Legendary narrow lane serving deep-fried paranthas.,Rabri Parantha
+Delhi,Old Delhi,Karim's,Food,Mid-range,4.7,Historic Mughal culinary institution near Jama Masjid.,Mutton Nihari
+Delhi,New Delhi,Indian Accent,Food,Expensive,4.9,India's top-rated fine-dining progressive menu.,Blue Cheese Naan
+Delhi,Connaught Place,Wenger's,Food,Mid-range,4.8,Iconic Swiss bakery running since the British era.,Waffles / Pastry
+Delhi,Old Delhi,Natraj Dahi Bhalle Wala,Food,Cheap,4.8,Famous for serving only two items for decades.,Dahi Bhalla
+Goa,Old Goa,Basilica of Bom Jesus,Religious,Cheap,4.9,UNESCO site holding the remains of St. Francis Xavier.,Bebinca
+Goa,Old Goa,Se Cathedral,Religious,Cheap,4.8,One of the largest churches in Asia - known for its Golden Bell.,Goan Fish Curry
+Goa,Ponda,Mangeshi Temple,Religious,Cheap,4.8,400-year-old temple dedicated to Lord Shiva.,Modak
+Goa,Ponda,Shantadurga Temple,Religious,Cheap,4.8,Temple dedicated to the Goddess of Peace.,Vegetarian Thali
+Goa,Panjim,Immaculate Conception Church,Religious,Cheap,4.8,Iconic white church with zigzag stairs in the city center.,Prawn Rissois
+Goa,Old Goa,Church of St. Cajetan,Religious,Cheap,4.7,Modeled after St. Peter's Basilica in Rome.,Serradura
+Goa,South Goa,Palolem Beach,Nature,Mid-range,4.9,Crescent-shaped beach famous for silent noise parties.,Crab Xacuti
+Goa,North Goa,Vagator Beach,Nature,Mid-range,4.8,Dramatic red cliffs and trance party epicenter.,Cocktails / Calamari
+Goa,South Goa,Agonda Beach,Nature,Mid-range,4.8,Serene quiet beach and Ridley turtle nesting site.,Woodfired Pizza
+Goa,North Goa,Morjim Beach,Nature,Mid-range,4.8,Little Russia - quiet beach with great birdwatching.,Prawn Balchao
+Goa,South Goa,Dudhsagar Waterfalls,Nature,Mid-range,4.9,Majestic four-tiered waterfall on the Mandovi River.,Goan Sausage Pao
+Goa,South Goa,Butterfly Beach,Nature,Cheap,4.7,Hidden cove accessible only by boat or forest trek.,Coconut Water
+Goa,North Goa,Arambol Beach,Nature,Cheap,4.7,Bohemian beach known for drum circles and paragliding.,Vegan Cafes
+Goa,Ponda,Sahakari Spice Farm,Nature,Mid-range,4.7,Organic spice plantation with guided tours and meals.,Buffet on Banana Leaf
+Goa,South Goa,Cotigao Wildlife Sanctuary,Nature,Cheap,4.6,Tall trees - nature trails - and a treetop watchtower.,Cashew Feni
+Goa,Sanguem,Netravali Bubbling Lake,Nature,Cheap,4.6,Sacred temple tank where natural methane causes bubbles.,Local Snacks
+Goa,North Goa,Fort Aguada,Heritage,Cheap,4.8,17th-century Portuguese fort with a lighthouse.,Seafood Platter
+Goa,North Goa,Chapora Fort,Heritage,Cheap,4.7,Famous Dil Chahta Hai fort with sunset views.,Sweet Corn
+Goa,Panjim,Fontainhas Latin Quarter,Heritage,Cheap,4.8,Heritage walk through colorful Portuguese-style houses.,Pork Vindaloo
+Goa,South Goa,Cabo de Rama Fort,Heritage,Cheap,4.7,Ancient fort offering dramatic views of the Arabian sea.,Beer / Fritters
+Goa,North Goa,Reis Magos Fort,Heritage,Mid-range,4.7,Beautifully restored fort showcasing Goan history.,Fish Thali
+Goa,North Goa,Thalassa,Food,Expensive,4.8,Famous Greek taverna with spectacular sunset views.,Souvlaki / Cocktails
+Goa,North Goa,Curlies,Food,Mid-range,4.6,Legendary beachfront shack on Anjuna beach.,Kingfish Fry
+Goa,Panjim,Mum's Kitchen,Food,Expensive,4.7,Upscale authentic Goan-Portuguese fusion cuisine.,Pork Sorpotel
+Gujarat,Somnath,Somnath Temple,Religious,Cheap,5.0,First among the twelve Jyotirlinga shrines of Shiva.,Khichdi / Kadhi
+Gujarat,Dwarka,Dwarkadhish Temple,Religious,Cheap,5.0,Part of the Char Dham yatra - dedicated to Lord Krishna.,Gujarati Thali
+Gujarat,Gandhinagar,Swaminarayan Akshardham,Religious,Cheap,4.9,Grand intricately carved temple and cultural complex.,Swaminarayan Khichdi
+Gujarat,Palitana,Shatrunjaya Hill Temples,Religious,Cheap,4.9,World's largest temple complex with 863 Jain temples.,Jain Thali
+Gujarat,Banaskantha,Ambaji Temple,Religious,Cheap,4.9,One of the 51 Shakti Peethas - no idol but a holy Yantra.,Mohan Thal (Prasad)
+Gujarat,Dwarka,Nageshwar Jyotirlinga,Religious,Cheap,4.8,Giant Shiva statue and one of the 12 Jyotirlingas.,Peda
+Gujarat,Modhera,Sun Temple,Religious,Cheap,4.8,11th-century architectural masterpiece with a step-well.,Fafda Jalebi
+Gujarat,Dwarka,Rukmini Devi Temple,Religious,Cheap,4.8,Beautifully carved temple dedicated to Krishna's queen.,Local Sweets
+Gujarat,Ahmedabad,Hutheesing Jain Temple,Religious,Cheap,4.7,19th-century marble temple with stunning architecture.,Khandvi
+Gujarat,Dakor,Ranchhodrai Temple,Religious,Cheap,4.7,Major pilgrimage site dedicated to Lord Krishna.,Gota / Bhajiya
+Gujarat,Junagadh,Gir National Park,Nature,Expensive,5.0,The only natural habitat of the Asiatic Lion in the world.,Kathiyawadi Thali
+Gujarat,Kutch,Great Rann of Kutch,Nature,Mid-range,5.0,World's largest white salt desert - stunning on full moons.,Kutchi Dabeli
+Gujarat,Dang,Saputara Hill Station,Nature,Mid-range,4.8,Gujarat's only hill station - known for lakes and waterfalls.,Bamboo Shoot Sabji
+Gujarat,Jamnagar,Narara Marine National Park,Nature,Mid-range,4.8,Walk on the ocean bed during low tide to see corals.,Seafood / Dhokla
+Gujarat,Sabarkantha,Polo Forest,Nature,Cheap,4.7,Ancient ruined temples hidden in a dense lush forest.,Picnic Food
+Gujarat,Kevadia,Statue of Unity,Heritage,Mid-range,5.0,The world's tallest statue (Sardar Vallabhbhai Patel).,Gujarati Buffet
+Gujarat,Patan,Rani ki Vav,Heritage,Cheap,4.9,UNESCO site; a massively intricate inverted temple stepwell.,Patola Sweets
+Gujarat,Ahmedabad,Sabarmati Ashram,Heritage,Cheap,4.9,Gandhi's residence and the center of the freedom struggle.,Khakhra
+Gujarat,Vadodara,Laxmi Vilas Palace,Heritage,Mid-range,4.8,Magnificent royal palace - four times the size of Buckingham.,Sev Usal
+Gujarat,Gandhinagar,Adalaj Stepwell,Heritage,Cheap,4.8,Five-story deep intricately carved Indo-Islamic stepwell.,Khaman
+Gujarat,Dholavira,Indus Valley Excavation,Heritage,Cheap,4.8,Ancient sophisticated Harappan city ruins.,Simple Thali
+Gujarat,Lothal,Ancient Dockyard,Heritage,Cheap,4.7,One of the world's earliest known ancient seaports.,Thepla
+Gujarat,Champaner,Champaner-Pavagadh Park,Heritage,Cheap,4.8,UNESCO site featuring ancient Hindu and Islamic ruins.,Fafda
+Gujarat,Ahmedabad,Manek Chowk,Food,Cheap,4.9,Historic square that turns into a bustling midnight food street.,Ghughra Sandwich
+Gujarat,Ahmedabad,Agashiye (House of MG),Food,Expensive,4.8,Premium heritage rooftop dining serving authentic thalis.,Grand Gujarati Thali
+Gujarat,Surat,Sasuji Dining Hall,Food,Mid-range,4.8,The best place to experience authentic Surati cuisine.,Surati Locho / Undhiyu
+Haryana,Kurukshetra,Brahma Sarovar,Religious,Cheap,4.9,Massive holy water tank - site of the Mahabharata war.,Kadhi Pakora
+Haryana,Kurukshetra,Jyotisar,Religious,Cheap,4.8,The exact spot where Lord Krishna delivered the Bhagavad Gita.,Malpua
+Haryana,Panchkula,Mata Mansa Devi Temple,Religious,Cheap,4.8,Highly revered Shakti shrine nestled in the Shivalik foothills.,Chole Bhature
+Haryana,Kurukshetra,Bhadrakali Temple,Religious,Cheap,4.7,One of the 51 Shakti Peethas (anklet of Sati fell here).,Peda
+Haryana,Hisar,Agroha Dham,Religious,Cheap,4.7,Grand temple complex dedicated to Goddess Mahalaxmi.,Churma
+Haryana,Gurgaon,Sultanpur Bird Sanctuary,Nature,Mid-range,4.8,Famous wintering spot for thousands of migratory birds.,Paranthas
+Haryana,Panchkula,Morni Hills,Nature,Mid-range,4.8,Haryana's only hill station - boasting lakes and pine forests.,Bajra Khichdi
+Haryana,Jhajjar,Bhindawas Bird Sanctuary,Nature,Cheap,4.6,Largest wetland in Haryana - a paradise for bird watchers.,Lassi
+Haryana,Gurgaon,Damdama Lake,Nature,Mid-range,4.5,Massive reservoir offering boating and adventure sports.,Picnic Snacks
+Haryana,Rohtak,Tilyar Lake,Nature,Cheap,4.5,Peaceful lake complex with a mini zoo and boating.,Aloo Paratha
+Haryana,Panipat,Panipat Battlefield Memorial,Heritage,Cheap,4.8,Kala Amb park - marking the site of the Third Battle of Panipat.,Tandoori Chicken
+Haryana,Kurukshetra,Sheikh Chilli's Tomb,Heritage,Cheap,4.7,Beautiful Persian-style tomb of a Sufi saint.,Rabri
+Haryana,Narnaul,Jal Mahal,Heritage,Cheap,4.6,16th-century pleasure palace surrounded by water.,Kachri ki Sabzi
+Haryana,Panchkula,Pinjore Gardens (Yadavindra),Heritage,Cheap,4.7,Magnificent 17th-century Mughal gardens.,Chaat / Kulfi
+Haryana,Hisar,Rakhigarhi Indus Valley,Heritage,Cheap,4.8,The largest known city of the ancient Indus Valley Civilization.,Local Thali
+Haryana,Murthal,Amrik Sukhdev Dhaba,Food,Mid-range,4.9,The most famous highway dhaba in India - open 24/7.,Tandoori Aloo Paratha
+Haryana,Karnal,Haveli,Food,Mid-range,4.7,Punjabi village-themed restaurant with incredible food.,Makki Roti & Saag
+Haryana,Murthal,Garam Dharam,Food,Mid-range,4.6,Bollywood/Dharmendra themed vibrant highway dhaba.,Dal Makhani
+Haryana,Sidhrawali,Old Rao Hotel,Food,Mid-range,4.7,Legendary stop on the Delhi-Jaipur highway.,Chana Masala / Naan
+Himachal Pradesh,Kangra,Jwala Devi Temple (Shakti Peeth),Religious,Cheap,5.0,Sacred temple famous for its eternally burning natural gas flame.,Temple Prasad
+Himachal Pradesh,Sirmaur,Paonta Sahib Gurudwara,Religious,Cheap,5.0,Highly revered Sikh shrine on the banks of the Yamuna River.,Langar
+Himachal Pradesh,Kasol (Kullu),Manikaran Sahib Gurudwara,Religious,Cheap,4.9,Famous pilgrimage site known for its natural hot springs.,Langar
+Himachal Pradesh,Spiti Valley,Key Monastery,Religious,Cheap,5.0,Spectacular 11th-century Tibetan Buddhist monastery on a hilltop.,Butter Tea
+Himachal Pradesh,McLeod Ganj,Dalai Lama Temple,Religious,Cheap,5.0,The spiritual center and residence of His Holiness the Dalai Lama.,Momos / Thukpa
+Himachal Pradesh,Palampur,Baijnath Shiv Temple,Religious,Cheap,4.9,Ancient 13th-century temple dedicated to Lord Shiva.,Prasad
+Himachal Pradesh,Manali,Hadimba Devi Temple,Religious,Cheap,4.9,Historic wooden temple nestled in a beautiful cedar forest.,Siddu
+Himachal Pradesh,Shimla,Jakhu Temple (Hanuman Ji),Religious,Cheap,4.8,Highest point in Shimla featuring a massive Hanuman statue.,Roasted Corn
+Himachal Pradesh,Bilaspur,Naina Devi Temple,Religious,Cheap,4.8,Prominent hilltop Shakti Peeth overlooking the Gobind Sagar lake.,Peda
+Himachal Pradesh,Una,Chintpurni Devi Temple,Religious,Cheap,4.8,Highly revered Shakti Peeth attracting thousands of devotees.,Halwa Prasad
+Himachal Pradesh,Kangra,Chamunda Devi Temple,Religious,Cheap,4.8,Ancient shrine dedicated to the fierce form of Goddess Durga.,Ladoo
+Himachal Pradesh,Mandi,Rewalsar Lake (Holy for 3 Religions),Religious,Cheap,4.8,Sacred lake revered by Hindus - Buddhists - and Sikhs.,Tibetan Bread
+Himachal Pradesh,Spiti Valley,Tabo Monastery (Ajanta of Himalayas),Religious,Cheap,4.9,Ancient monastery famous for its exquisite stucco sculptures.,Tsampa
+Himachal Pradesh,Spiti Valley,Dhankar Monastery,Religious,Cheap,4.7,Fort-monastery dramatically perched on a high cliff.,Spitian Thali
+Himachal Pradesh,Mandi,Bhootnath Temple,Religious,Cheap,4.7,Ancient Shiva temple dating back to the 1520s.,Prasad
+Himachal Pradesh,Hamirpur,Baba Balak Nath,Religious,Cheap,4.9,Cave temple dedicated to a Hindu deity worshipped in North India.,Rota Prasad
+Himachal Pradesh,Bharmour (Chamba),84 Temples (Chaurasi Mandir),Religious,Cheap,4.8,Cluster of 84 ancient Hindu temples built in the 9th century.,Rajma Madra
+Himachal Pradesh,Kullu,Bijli Mahadev Temple,Religious,Cheap,4.9,Famous for a tall staff that attracts lightning to shatter the Shiva Linga.,Local Sweets
+Himachal Pradesh,Kangra,Baglamukhi Temple,Religious,Cheap,4.7,Tantric temple visited by many to win legal battles and overcome enemies.,Yellow Prasad
+Himachal Pradesh,Rohru (Shimla),Hatkoti Temple,Religious,Cheap,4.6,Ancient Pagoda-style temple dedicated to Goddess Mahishasuramardini.,Apples / Pahadi Food
+Himachal Pradesh,Sarahan,Bhimakali Temple,Religious,Cheap,4.8,Stunning wooden temple - one of the 51 Shakti Peethas.,Dham
+Himachal Pradesh,Solan,Jatoli Shiva Temple (Asia's Highest),Religious,Cheap,4.8,Massive and magnificent Shiva temple surrounded by hills.,Kheer
+Himachal Pradesh,Solan,Shoolini Mata Temple,Religious,Cheap,4.7,Dedicated to Goddess Shoolini - featuring an annual vibrant fair.,Chana Poori
+Himachal Pradesh,Sirmaur,Renuka Ji Temple & Lake,Religious,Cheap,4.6,Lake shaped like a reclining woman - dedicated to Goddess Renuka.,Fish Fry
+Himachal Pradesh,Lahaul,Triloknath Temple,Religious,Cheap,4.8,Sacred to both Hindus and Buddhists - located in the remote Lahaul valley.,Butter Tea
+Himachal Pradesh,Shimla,Kalka-Shimla Toy Train (UNESCO),Heritage,Mid-range,5.0,A scenic historic narrow-gauge railway ride through the mountains.,Train Snacks
+Himachal Pradesh,Shimla,Viceregal Lodge (IIAS),Heritage,Cheap,4.9,Magnificent Scottish baronial-style building from the British era.,Coffee
+Himachal Pradesh,Kangra,Kangra Fort,Heritage,Cheap,4.8,One of the oldest and largest forts in the Himalayas.,Local Thali
+Himachal Pradesh,Kangra,Masroor Rock Cut Temple,Heritage,Cheap,4.9,8th-century monolithic rock-cut temples - often called the Himalayan Pyramids.,Tea / Biscuits
+Himachal Pradesh,Manali,Naggar Castle,Heritage,Cheap,4.7,A beautiful blend of Himalayan and European architecture.,Trout Fish
+Himachal Pradesh,Spiti Valley,Gue Mummy (500 Year Old),Heritage,Cheap,4.8,The naturally preserved 500-year-old mummy of a Buddhist monk.,Local Butter Tea
+Himachal Pradesh,Dharamshala,Norbulingka Institute,Heritage,Cheap,4.8,Beautiful center dedicated to the preservation of Tibetan culture and art.,Tibetan Thali
+Himachal Pradesh,Sangla (Kinnaur),Kamru Fort,Heritage,Cheap,4.7,Historic wooden fort and shrine overlooking the stunning Baspa valley.,Kinnauri Apples
+Himachal Pradesh,Rampur,Padam Palace,Heritage,Cheap,4.6,Royal palace known for its exquisite wood and glass work.,Pahadi Rajma
+Himachal Pradesh,Shimla,The Ridge & Christ Church,Heritage,Cheap,4.8,The iconic open space and neo-Gothic church in the heart of Shimla.,Soft Softy Ice Cream
+Himachal Pradesh,Shimla,Gaiety Theatre,Heritage,Cheap,4.7,Historic Victorian-style theater on the Mall Road.,Bakery Items
+Himachal Pradesh,Chamba,Bhuri Singh Museum,Heritage,Cheap,4.6,Museum housing a rich collection of Pahari miniature paintings.,Chamba Chukh
+Himachal Pradesh,Chamba,Rang Mahal,Heritage,Cheap,4.5,Palace of Colors - featuring beautiful frescoes and artifacts.,Local Snacks
+Himachal Pradesh,Solan,Arki Fort,Heritage,Cheap,4.4,18th-century fort famous for its beautiful Kangra style paintings.,Tea / Pakoras
+Himachal Pradesh,Nahan,Jaitak Fort,Heritage,Cheap,4.3,Ruins of a historic Gurkha fort offering panoramic views.,Samosa
+Himachal Pradesh,Dharamshala,War Memorial,Heritage,Cheap,4.6,Monument honoring the brave soldiers of Himachal Pradesh.,Momos
+Himachal Pradesh,Manali,Rohtang Pass,Nature,Expensive,5.0,High mountain pass offering spectacular snow views and adventures.,Maggi
+Himachal Pradesh,Spiti Valley,Chandratal Lake,Nature,Mid-range,5.0,The Lake of the Moon - a stunning high-altitude crescent lake.,Camp Soups
+Himachal Pradesh,Dalhousie,Khajjiar (Mini Switzerland),Nature,Mid-range,4.9,Beautiful saucer-shaped meadow surrounded by dense pine forests.,Chana Bhatura
+Himachal Pradesh,Bir (Kangra),Bir Billing (Paragliding Capital),Nature,Expensive,5.0,World-famous site for paragliding and aero-sports.,Tibetan Cafe Food
+Himachal Pradesh,McLeod Ganj,Triund Trek,Nature,Mid-range,4.9,Extremely popular scenic trek offering views of the Dhauladhar range.,Energy Bars / Tea
+Himachal Pradesh,Kinnaur,Chitkul (Last Village of India),Nature,Mid-range,5.0,Scenic village on the Indo-Tibetan border beside the Baspa river.,Rajma Chawal
+Himachal Pradesh,Manali,Solang Valley,Nature,Mid-range,4.8,Hub for adventure sports like skiing - zorbing - and paragliding.,Siddu
+Himachal Pradesh,Manali/Lahaul,Atal Tunnel,Nature,Mid-range,4.9,The longest highway single-tube tunnel above 10000 feet.,Coffee / Snacks
+Himachal Pradesh,Mandi,Prashar Lake,Nature,Mid-range,4.9,Mystical lake featuring a floating island and an ancient temple.,Kadhi Chawal
+Himachal Pradesh,Tirthan Valley,Great Himalayan National Park,Nature,Expensive,4.9,UNESCO site featuring incredible biodiversity and pristine trekking.,Trout Fish Curry
+Himachal Pradesh,Kullu,Jibhi & Jalori Pass,Nature,Mid-range,4.8,Offbeat beautiful hamlets perfect for nature lovers and trekkers.,Siddu with Ghee
+Himachal Pradesh,Mandi,Barot Valley,Nature,Mid-range,4.7,Peaceful valley known for trout fishing and the Uhl river.,Fresh Trout
+Himachal Pradesh,Kullu,Kasol & Parvati Valley,Nature,Mid-range,4.8,The Amsterdam of India - famous for Israeli cafes and pine forests.,Falafel / Shakshuka
+Himachal Pradesh,Kullu,Kheerganga Trek,Nature,Mid-range,4.9,Famous trek culminating in natural hot water springs.,Nutella Pancakes
+Himachal Pradesh,Shimla,Narkanda (Hatu Peak),Nature,Mid-range,4.8,Skiing destination featuring the high-altitude Hatu Peak.,Pahadi Thali
+Himachal Pradesh,Shimla,Kufri Fun World,Nature,Mid-range,4.5,High-altitude amusement park offering snow activities.,Chole Bhature
+Himachal Pradesh,Chail,Chail Cricket Ground (Highest),Nature,Cheap,4.6,The highest cricket ground in the world surrounded by thick deodar trees.,Local Snacks
+Himachal Pradesh,Sirmaur,Renuka Lake (Largest Lake in HP),Nature,Cheap,4.7,Serene lake offering boating and a small wildlife park.,Fish Pakora
+Himachal Pradesh,Dharamshala,Kareri Lake,Nature,Mid-range,4.8,Beautiful shallow freshwater lake fed by melting glaciers.,Trekker Meals
+Himachal Pradesh,Pangi (Chamba),Sach Pass,Nature,Expensive,5.0,Thrilling and rugged mountain pass connecting Chamba and Pangi.,Dhaba Food
+Himachal Pradesh,Spiti,Pin Valley National Park,Nature,Mid-range,4.7,Cold desert national park famous for the elusive Snow Leopard.,Momos
+Himachal Pradesh,Kinnaur,Kalpa (Kinner Kailash View),Nature,Mid-range,4.9,Majestic village offering the best views of the sacred Kinner Kailash peak.,Apples
+Himachal Pradesh,Kinnaur,Nako Lake,Nature,Mid-range,4.6,High-altitude serene lake surrounded by willow and poplar trees.,Tibetan Food
+Himachal Pradesh,Spiti Valley,Hikkim (Highest Post Office),Nature,Cheap,4.8,Send a postcard from the world's highest functioning post office.,Mint Tea
+Himachal Pradesh,Dalhousie,Chamera Lake,Nature,Mid-range,4.7,Beautiful artificial lake formed by the Chamera Dam.,Pakoras
+Himachal Pradesh,Shimla,Sita Ram Chole Bhature,Food,Cheap,4.8,Legendary local spot in Shimla for the most delicious Chole Bhature.,Chole Bhature
+Himachal Pradesh,Old Manali,Cafe 1947,Food,Mid-range,4.8,Riverside vintage cafe known for its great vibe and live music.,Wood-fired Pizza
+Himachal Pradesh,McLeod Ganj,Jimmy's Italian Kitchen,Food,Mid-range,4.7,Famous for authentic Italian cuisine in the heart of the Himalayas.,Pasta / Pizza
+Himachal Pradesh,McLeod Ganj,Illiterati Cafe,Food,Mid-range,4.8,Aesthetic book cafe offering stunning mountain views and great coffee.,Pancakes
+Himachal Pradesh,Shimla,Wake & Bake Cafe,Food,Mid-range,4.7,Popular cafe on Mall Road known for its artistic vibe and baked goods.,Waffles / Coffee
+Himachal Pradesh,Shimla,Himachali Rasoi,Food,Mid-range,4.7,The best place to try an authentic traditional Himachali Dham.,Kangri Dham
+Himachal Pradesh,Manali,Johnson's Cafe,Food,Expensive,4.7,Iconic fine-dining spot known for its legendary trout dishes.,Baked Trout
+Himachal Pradesh,Kasauli,Bun Samosa at Narinder Sweet,Food,Cheap,4.8,Extremely famous street food shop serving a unique Bun Samosa.,Bun Samosa
+Himachal Pradesh,Kaza (Spiti),Himalayan Cafe,Food,Mid-range,4.6,Cozy retreat in cold Spiti offering hearty meals and hot drinks.,Sea Buckthorn Tea
+Jharkhand,Deoghar,Baidyanath Jyotirlinga,Religious,Cheap,5.0,One of the 12 Jyotirlingas - extremely crowded in Shravan.,Peda
+Jharkhand,Giridih,Parasnath Hill (Shikharji),Religious,Cheap,5.0,Holiest Jain pilgrimage site where 20 Tirthankaras attained Nirvana.,Jain Thali
+Jharkhand,Ramgarh,Chhinnamasta Temple,Religious,Cheap,4.9,Famous Tantric temple located at the confluence of two rivers.,Prasad
+Jharkhand,Ranchi,Pahari Mandir,Religious,Cheap,4.8,Shiva temple atop a hill - famous for flying the National Flag.,Dhuska
+Jharkhand,Ranchi,Sun Temple (Surya Mandir),Religious,Cheap,4.8,Striking temple built in the shape of a massive chariot.,Litti Chokha
+Jharkhand,Ranchi,Jagannath Temple,Religious,Cheap,4.7,17th-century hilltop temple resembling the one in Puri.,Malpua
+Jharkhand,Chatra,Bhadrakali Temple (Itkhori),Religious,Cheap,4.7,Ancient confluence of Hindu - Jain - and Buddhist history.,Handia (Rice Beer)
+Jharkhand,Latehar,Lodh Falls,Nature,Cheap,4.9,Jharkhand's highest waterfall hidden deep in dense forests.,Bamboo Shoots
+Jharkhand,Ranchi,Hundru Falls,Nature,Cheap,4.8,Spectacular waterfall dropping from a height of 320 feet.,Roasted Corn
+Jharkhand,Latehar,Betla National Park,Nature,Mid-range,4.8,One of India's earliest tiger reserves - rich in elephants and bison.,Rugra (Mushroom)
+Jharkhand,Latehar,Netarhat (Queen of Chotanagpur),Nature,Mid-range,4.9,Beautiful plateau famous for mesmerising sunrises and sunsets.,Chilka Roti
+Jharkhand,Ramgarh,Patratu Valley,Nature,Mid-range,4.8,Breathtaking winding ghat roads and a massive sparkling dam.,Fish Fry
+Jharkhand,Jamshedpur,Dalma Wildlife Sanctuary,Nature,Cheap,4.7,Famous for its large population of Indian elephants.,Tribal Thali
+Jharkhand,Ranchi,Jonha Falls,Nature,Cheap,4.7,Hanging valley falls - accessible by descending 700 steps.,Arsa Roti
+Jharkhand,Dumka,Maluti Temples,Heritage,Cheap,4.8,Village of 72 ancient terracotta temples decorated with epics.,Pitha
+Jharkhand,Latehar,Palamu Forts,Heritage,Cheap,4.7,Twin ruined forts inside the Betla National Park jungle.,Mutton Curry
+Jharkhand,Hazaribagh,Megaliths of Hazaribagh,Heritage,Cheap,4.7,Ancient astronomical megalithic stones predating 3000 BC.,Sattu Paratha
+Jharkhand,Gumla,Navratangarh Fort Ruins,Heritage,Cheap,4.6,Ancient capital of the Nagvanshi kings - intricate brickwork.,Handia
+Jharkhand,Ranchi,Kaveri Restaurant,Food,Mid-range,4.8,The most iconic multi-cuisine family restaurant in Ranchi.,Masala Dosa / Thali
+Jharkhand,Ranchi,The Ruin House,Food,Mid-range,4.7,Aesthetic cafe offering a mix of modern and tribal fusion food.,Wood-fired Pizza
+Karnataka,Hampi,Virupaksha Temple,Religious,Cheap,5.0,7th-century active temple in the heart of the UNESCO ruins.,South Indian Meals
+Karnataka,Murudeshwar,Murudeshwar Temple,Religious,Cheap,4.9,Second tallest Shiva statue in the world - right on the beach.,Fish Curry
+Karnataka,Udupi,Sri Krishna Matha,Religious,Cheap,4.9,13th-century temple where Krishna is worshipped through a window.,Udupi Masala Dosa
+Karnataka,Shravanabelagola,Gommateshwara Statue,Religious,Cheap,4.9,57-foot tall monolithic Jain statue on top of a hill.,Bisi Bele Bath
+Karnataka,Mysuru,Chamundeshwari Temple,Religious,Cheap,4.8,Ancient hilltop temple overlooking the city of Mysore.,Mysore Pak
+Karnataka,Sringeri,Vidyashankara Temple,Religious,Cheap,4.8,Unique temple featuring 12 zodiac pillars indicating solar months.,Neer Dosa
+Karnataka,Gokarna,Mahabaleshwar Temple,Religious,Cheap,4.8,4th-century temple housing the sacred Atmalinga.,Prasad Meals
+Karnataka,Coorg,Abbey Falls,Nature,Cheap,4.8,Stunning cascade surrounded by coffee bushes and spice estates.,Pandi Curry (Pork)
+Karnataka,Bandipur,Bandipur National Park,Nature,Expensive,4.9,Premier tiger reserve and elephant habitat in the Nilgiris.,Forest Camp Food
+Karnataka,Chikmagalur,Mullayanagiri Peak,Nature,Mid-range,4.9,Highest peak in Karnataka - excellent for sunrise trekking.,Filter Coffee
+Karnataka,Gokarna,Om Beach,Nature,Mid-range,4.8,Beautiful beach naturally shaped like the spiritual symbol 'Om'.,Seafood / Sizzlers
+Karnataka,Shimoga,Jog Falls,Nature,Cheap,4.9,India's second-highest plunge waterfall - spectacular in monsoon.,Akki Roti
+Karnataka,Kabini,Nagarhole National Park,Nature,Expensive,4.9,Famous for black panthers - tigers - and a massive elephant population.,Safari Buffet
+Karnataka,Agumbe,Agumbe Rainforest,Nature,Cheap,4.8,The Cherrapunji of the South - known for King Cobras and sunsets.,Kadubu
+Karnataka,Hampi,Hampi UNESCO Ruins,Heritage,Cheap,5.0,Breathtaking ruins of the ancient Vijayanagara Empire.,Banana Flower Curry
+Karnataka,Mysuru,Mysore Palace,Heritage,Mid-range,5.0,Incredibly opulent royal palace - illuminated at night.,Mysore Masala Dosa
+Karnataka,Badami,Badami Cave Temples,Heritage,Cheap,4.9,6th-century rock-cut cave temples carved out of red sandstone.,Jolada Roti
+Karnataka,Pattadakal,Group of Monuments,Heritage,Cheap,4.8,UNESCO site showcasing the peak of Chalukya architecture.,Enne Gai (Brinjal)
+Karnataka,Vijayapura,Gol Gumbaz,Heritage,Cheap,4.8,Massive mausoleum with the second-largest dome in the world.,Biryani
+Karnataka,Bidar,Bidar Fort,Heritage,Cheap,4.7,Sprawling 15th-century Bahmani fort with complex water systems.,Kebabs
+Karnataka,Bengaluru,Vidyarthi Bhavan,Food,Cheap,4.9,Historic 1943 eatery famous for crispy - thick - butter dosas.,Benne Masala Dosa
+Karnataka,Bengaluru,CTR (Shri Sagar),Food,Cheap,4.8,Legendary Malleswaram spot for the ultimate butter dosa.,Benne Dosa
+Karnataka,Mysuru,Hotel Original Vinayaka Mylari,Food,Cheap,4.8,World-famous soft dosas served on banana leaves.,Mylari Dosa
+Karnataka,Mangaluru,Shetty Lunch Home,Food,Mid-range,4.8,The birthplace of the iconic Mangalorean Ghee Roast.,Chicken Ghee Roast
+Kerala,Thiruvananthapuram,Padmanabhaswamy Temple,Religious,Cheap,5.0,World's richest Hindu temple - featuring a reclining Lord Vishnu.,Pal Payasam
+Kerala,Pathanamthitta,Sabarimala Temple,Religious,Cheap,5.0,Massive hill-shrine dedicated to Lord Ayyappa.,Appam / Aravana
+Kerala,Thrissur,Guruvayur Temple,Religious,Cheap,4.9,Highly revered Krishna temple known as the Dwarka of the South.,Temple Prasadam
+Kerala,Ernakulam,Chottanikkara Temple,Religious,Cheap,4.8,Famous Bhagavati temple known for its healing powers.,Kerala Meals
+Kerala,Thrissur,Vadakkunnathan Temple,Religious,Cheap,4.8,Ancient Shiva temple famous for the grand Thrissur Pooram festival.,Neyyappam
+Kerala,Kochi,St. Francis Church,Religious,Cheap,4.7,Oldest European church in India - original burial site of Vasco da Gama.,Plum Cake
+Kerala,Thiruvananthapuram,Beemapally Mosque,Religious,Cheap,4.7,Sacred shrine dedicated to Syedunnisa Beema Beevi.,Biryani
+Kerala,Idukki,Munnar Tea Estates,Nature,Mid-range,5.0,Endless rolling green hills covered in misty tea plantations.,Cardamom Tea
+Kerala,Alappuzha,Alleppey Backwaters,Nature,Expensive,5.0,Iconic network of canals famous for luxury houseboat cruises.,Karimeen Pollichathu
+Kerala,Wayanad,Wayanad Wildlife Sanctuary,Nature,Mid-range,4.9,Lush green forests known for large wild elephant herds.,Bamboo Biryani
+Kerala,Idukki,Periyar Tiger Reserve,Nature,Mid-range,4.9,Massive protected forest offering boat safaris on Periyar lake.,Malabar Parotta
+Kerala,Thiruvananthapuram,Kovalam Beach,Nature,Mid-range,4.8,Famous crescent-shaped beach with a prominent lighthouse.,Grilled Seafood
+Kerala,Thiruvananthapuram,Varkala Cliff Beach,Nature,Mid-range,4.9,Stunning beach backed by red laterite cliffs and natural springs.,Prawn Mango Curry
+Kerala,Thrissur,Athirappilly Waterfalls,Nature,Cheap,4.9,The Niagara of India - famous from the movie Baahubali.,Tapioca (Kappa)
+Kerala,Palakkad,Silent Valley National Park,Nature,Mid-range,4.8,Untouched pristine tropical evergreen rainforest.,Kerala Sadya
+Kerala,Kochi,Fort Kochi,Heritage,Mid-range,4.9,Historic neighborhood with Chinese fishing nets and colonial vibes.,Fish Moilee
+Kerala,Kochi,Mattancherry Palace,Heritage,Cheap,4.7,Portuguese palace featuring brilliant Hindu mural art.,Banana Chips
+Kerala,Kasaragod,Bekal Fort,Heritage,Cheap,4.8,Massive keyhole-shaped fort right on the Arabian Sea coast.,Neer Dosa
+Kerala,Wayanad,Edakkal Caves,Heritage,Cheap,4.8,Ancient caves featuring Neolithic petroglyphs (rock carvings).,Unniyappam
+Kerala,Thiruvananthapuram,Napier Museum,Heritage,Cheap,4.7,19th-century art and natural history museum in an architectural marvel.,Filter Coffee
+Kerala,Kozhikode,Paragon Restaurant,Food,Mid-range,4.9,Legendary spot - often rated as one of India's best for Malabar food.,Thalassery Biryani
+Kerala,Kochi,Kashi Art Cafe,Food,Expensive,4.7,Iconic hipster cafe blending great coffee with contemporary art.,Chocolate Cake
+Kerala,Kozhikode,Kayees Rahmathulla Cafe,Food,Mid-range,4.8,The undisputed king of Kozhikode's famous mutton biryani.,Mutton Biryani
+Madhya Pradesh,Ujjain,Mahakaleshwar Jyotirlinga,Religious,Cheap,5.0,One of the 12 Jyotirlingas - famous for the Bhasma Aarti.,Ujjaini Sev
+Madhya Pradesh,Khandwa,Omkareshwar Jyotirlinga,Religious,Cheap,5.0,Sacred island temple shaped like the holy symbol Om.,Peda
+Madhya Pradesh,Raisen,Sanchi Stupa,Religious,Cheap,4.9,UNESCO site - one of the oldest stone Buddhist structures in India.,Poha Jalebi
+Madhya Pradesh,Khajuraho,Kandariya Mahadeva Temple,Religious,Cheap,4.9,The largest and most ornate Hindu temple in the Khajuraho group.,Bundeli Thali
+Madhya Pradesh,Datia,Pitambara Peeth,Religious,Cheap,4.8,Highly revered Shakti Peeth dedicated to Goddess Baglamukhi.,Mathura Peda
+Madhya Pradesh,Maihar,Maa Sharda Devi Temple,Religious,Cheap,4.8,Hilltop shrine accessed by 1000 steps or a ropeway.,Prasad
+Madhya Pradesh,Umaria,Bandhavgarh National Park,Nature,Expensive,5.0,Famous for having the highest density of Royal Bengal Tigers.,Jungle Camp Thali
+Madhya Pradesh,Mandla,Kanha Tiger Reserve,Nature,Expensive,5.0,The inspiration for The Jungle Book - rich in tigers and Barasingha.,Mahua Drink
+Madhya Pradesh,Jabalpur,Bhedaghat Marble Rocks,Nature,Mid-range,4.9,Stunning marble gorge on the Narmada River - best seen by moonlight.,Sabudana Khichdi
+Madhya Pradesh,Seoni,Pench National Park,Nature,Expensive,4.9,Beautiful teak forest reserve offering excellent tiger sightings.,Bhutte Ki Kees
+Madhya Pradesh,Narmadapuram,Pachmarhi Hill Station,Nature,Mid-range,4.8,The Queen of Satpura - offering waterfalls - caves - and cool weather.,Dal Bafla
+Madhya Pradesh,Jabalpur,Dhuandhar Falls,Nature,Cheap,4.8,Powerful waterfall where the Narmada River plunges creating a mist.,Chana Samosa
+Madhya Pradesh,Chhatarpur,Khajuraho Group of Monuments,Heritage,Mid-range,5.0,UNESCO site famous for stunning Nagara-style architectural erotica.,Mutton Rogan Josh
+Madhya Pradesh,Gwalior,Gwalior Fort,Heritage,Cheap,4.9,The pearl amongst fortresses in India - a massive hill fort.,Bedmi Puri
+Madhya Pradesh,Raisen,Bhimbetka Rock Shelters,Heritage,Cheap,4.9,UNESCO site featuring 30000-year-old prehistoric cave paintings.,Samosa
+Madhya Pradesh,Dhar,Mandu (Jahaz Mahal),Heritage,Cheap,4.8,Ancient ruined fortress city featuring the famous Ship Palace.,Dal Paniya
+Madhya Pradesh,Niwari,Orchha Fort Complex,Heritage,Cheap,4.8,16th-century palaces and cenotaphs on the Betwa River.,Bundelkhandi Thali
+Madhya Pradesh,Gwalior,Jai Vilas Palace,Heritage,Mid-range,4.7,Grand royal palace showcasing the world's largest crystal chandeliers.,Mawa Bati
+Madhya Pradesh,Indore,Chappan Dukan,Food,Cheap,4.9,Famous street boasting exactly 56 shops of incredible street food.,Johnny Hot Dog
+Madhya Pradesh,Indore,Sarafa Bazaar,Food,Cheap,4.9,Jewelry market by day - bustling vegetarian food street by night.,Garadu / Bhutte Ki Kees
+Madhya Pradesh,Bhopal,Manohar Dairy & Eatery,Food,Mid-range,4.8,Iconic spot in the capital for sweets - chaat - and North Indian meals.,Chole Bhature
+Maharashtra,Mumbai,Siddhivinayak Temple,Religious,Cheap,5.0,Highly visited Ganesha temple frequented by celebrities.,Modak
+Maharashtra,Nashik,Trimbakeshwar Jyotirlinga,Religious,Cheap,5.0,Ancient Shiva temple and the source of the Godavari River.,Misal Pav
+Maharashtra,Ahmednagar,Shirdi Sai Baba Sansthan,Religious,Cheap,5.0,Massive pilgrimage center dedicated to the revered saint Sai Baba.,Prasadalaya Meals
+Maharashtra,Kolhapur,Mahalaxmi Temple,Religious,Cheap,4.9,Ancient Shakti Peeth where the sun's rays directly hit the deity.,Kolhapuri Thali
+Maharashtra,Pune,Dagdusheth Halwai Ganpati,Religious,Cheap,4.9,Richly adorned iconic Ganesha temple in the heart of Pune.,Pithla Bhakri
+Maharashtra,Aurangabad,Grishneshwar Jyotirlinga,Religious,Cheap,4.8,The 12th Jyotirlinga - located near the Ellora Caves.,Puran Poli
+Maharashtra,Dharashiv,Tulja Bhavani Temple,Religious,Cheap,4.8,Revered Shakti Peeth - family deity of Chhatrapati Shivaji Maharaj.,Jawari Bhakri
+Maharashtra,Satara,Mahabaleshwar,Nature,Mid-range,4.9,Famous hill station known for its strawberries - valleys - and viewpoints.,Strawberry Cream
+Maharashtra,Chandrapur,Tadoba Andhari Tiger Reserve,Nature,Expensive,4.9,Maharashtra's oldest and largest national park - great for tigers.,Saoji Chicken
+Maharashtra,Pune,Lonavala & Khandala,Nature,Mid-range,4.8,Twin hill stations popular for monsoon treks and waterfalls.,Vada Pav / Chikki
+Maharashtra,Satara,Kaas Plateau,Nature,Mid-range,4.8,UNESCO site - Maharashtra's Valley of Flowers blooming in September.,Kanda Poha
+Maharashtra,Raigad,Alibaug Beaches,Nature,Mid-range,4.7,Coastal town known for clean beaches and water sports.,Surmai Fish Fry
+Maharashtra,Buldhana,Lonar Crater Lake,Nature,Mid-range,4.8,National geo-heritage monument formed by a meteorite impact.,Zunka Bhakar
+Maharashtra,Raigad,Matheran,Nature,Mid-range,4.7,Asia's only automobile-free hill station - accessible by toy train.,Maggi / Tea
+Maharashtra,Chhatrapati Sambhajinagar,Ajanta Caves,Heritage,Mid-range,5.0,UNESCO site featuring 2nd-century BC Buddhist rock-cut cave art.,Sabudana Vada
+Maharashtra,Chhatrapati Sambhajinagar,Ellora Caves,Heritage,Mid-range,5.0,UNESCO site with the massive monolithic Kailasa rock temple.,Bharli Vangi
+Maharashtra,Mumbai,Gateway of India,Heritage,Cheap,4.9,Iconic 20th-century arch monument overlooking the Arabian Sea.,Pav Bhaji
+Maharashtra,Raigad,Raigad Fort,Heritage,Cheap,4.9,The glorious hill-fort capital of Chhatrapati Shivaji Maharaj.,Pithla Bhakri
+Maharashtra,Satara,Pratapgad Fort,Heritage,Cheap,4.8,Historic site of the battle between Shivaji Maharaj and Afzal Khan.,Thalipeeth
+Maharashtra,Mumbai,Elephanta Caves,Heritage,Mid-range,4.8,UNESCO site on an island - featuring ancient Shiva rock sculptures.,Seafood
+Maharashtra,Chhatrapati Sambhajinagar,Daulatabad Fort,Heritage,Cheap,4.8,Formidable 12th-century hill fortress with incredible defense systems.,Naan Qalia
+Maharashtra,Pune,Shaniwar Wada,Heritage,Cheap,4.7,The historical seat of the Peshwas of the Maratha Empire.,Mastani Drink
+Maharashtra,Mumbai,Bademiya,Food,Expensive,4.8,Legendary late-night street food stall famous for its kebabs.,Mutton Baida Roti
+Maharashtra,Pune,Kayani Bakery,Food,Cheap,4.9,Historic bakery famous nationwide for its authentic Shrewsbury biscuits.,Shrewsbury Biscuits
+Maharashtra,Mumbai,Gajalee,Food,Expensive,4.8,High-end iconic restaurant serving the best Maharashtrian seafood.,Bombil Fry
+Manipur,Imphal,Shri Govindaji Temple,Religious,Cheap,4.8,Historic Vaishnavite temple adjoining the royal palace.,Kangshoi
+Manipur,Imphal,Sanamahi Temple,Religious,Cheap,4.7,Sacred temple dedicated to the indigenous Sanamahi faith.,Eromba
+Manipur,Imphal,ISKCON Imphal,Religious,Cheap,4.8,Beautifully illuminated temple known for its evening aarti.,Vegetarian Prasadam
+Manipur,Thoubal,Kaina Temple,Religious,Cheap,4.6,Sacred Hindu hilltop temple surrounded by beautiful scenery.,Chamthong
+Manipur,Imphal,Mahabali Temple,Religious,Cheap,4.6,Ancient Hanuman temple nestled in a beautiful monkey grove.,Prasad
+Manipur,Bishnupur,Loktak Lake,Nature,Mid-range,5.0,The largest freshwater lake in Northeast India with floating islands.,Fried Fish
+Manipur,Bishnupur,Keibul Lamjao National Park,Nature,Mid-range,4.9,The only floating national park in the world - home to the Sangai deer.,Local Thali
+Manipur,Ukhrul,Shirui Kashong Peak,Nature,Mid-range,4.8,Famous for the rare Shirui Lily that blooms only on this mountain.,Pork Curry
+Manipur,Senapati,Dzuku Valley,Nature,Mid-range,4.9,Stunning high-altitude valley known for its rolling green carpets.,Smoked Pork
+Manipur,Noney,Khoupum Valley,Nature,Cheap,4.7,Unexplored picturesque valley featuring the beautiful Khoupum Waterfall.,Bamboo Shoot Stew
+Manipur,Kangpokpi,Koubru Leikha,Nature,Cheap,4.7,Sacred mountain peak offering challenging treks and stunning views.,Roasted Meat
+Manipur,Imphal,Kangla Fort,Heritage,Cheap,4.9,Ancient political and religious center of Manipur.,Eromba
+Manipur,Moirang,INA War Museum,Heritage,Cheap,4.8,First place where the Indian tricolor was hoisted by Netaji Subhas Chandra Bose.,Singju
+Manipur,Imphal,Ima Keithel (Mother's Market),Heritage,Cheap,4.9,The only market in the world run entirely by women.,Manipuri Thali
+Manipur,Imphal,Manipur State Museum,Heritage,Cheap,4.7,Showcases tribal artifacts - ancient weapons - and royal polo gear.,Tea
+Manipur,Kakching,Sekta Archaeological Living Museum,Heritage,Cheap,4.6,Preserved site of an ancient burial mound detailing tribal history.,Local Snacks
+Manipur,Imphal,RKCS Art Gallery,Heritage,Cheap,4.8,Showcases incredible historical paintings of Manipur's timeline.,Coffee
+Manipur,Imphal,Luxmi Kitchen,Food,Mid-range,4.8,Best spot in Imphal for a traditional authentic Manipuri Thali.,Manipuri Fish Thali
+Manipur,Imphal,Naoba's Restaurant,Food,Mid-range,4.7,Highly rated for a great mix of local and Pan-Asian cuisine.,Smoked Pork
+Manipur,Imphal,Forage,Food,Expensive,4.8,Modern eatery sourcing local ingredients for global and tribal dishes.,Chicken Bamboo
+Manipur,Imphal,Flavour,Food,Mid-range,4.6,Popular bakery and cafe known for great fast food and desserts.,Cakes / Coffee
+Meghalaya,West Jaintia Hills,Nartiang Durga Temple,Religious,Cheap,4.8,600-year-old highly revered Shakti Peeth of the Jaintia Kings.,Red Rice Thali
+Meghalaya,Shillong,Cathedral of Mary Help,Religious,Cheap,4.8,Striking blue-glass cathedral built on a high hilltop in Shillong.,Bakery Items
+Meghalaya,Shillong,Mahadev Khola Dham,Religious,Cheap,4.7,Ancient Shiva cave temple discovered over 150 years ago.,Prasad
+Meghalaya,Sohra,Cherrapunji (Sohra),Nature,Mid-range,5.0,One of the wettest places on Earth - full of waterfalls and caves.,Jadoh (Pork/Rice)
+Meghalaya,West Jaintia Hills,Dawki River (Umngot),Nature,Mid-range,5.0,Famous crystal-clear river where boats appear to float on air.,River Fish Curry
+Meghalaya,Sohra,Double Decker Root Bridge,Nature,Mid-range,5.0,Bioengineering marvel requiring a strenuous 3000-step jungle trek.,Maggi / Black Tea
+Meghalaya,Sohra,Nohkalikai Falls,Nature,Mid-range,4.9,India's tallest plunge waterfall - dropping from a green plateau.,Pineapples / Corn
+Meghalaya,East Khasi Hills,Mawlynnong Village,Nature,Cheap,4.9,Famously awarded the title of the Cleanest Village in Asia.,Bamboo Shoot Pork
+Meghalaya,Ri Bhoi,Umiam Lake (Barapani),Nature,Mid-range,4.8,Massive picturesque man-made lake resembling Scottish lochs.,Momos
+Meghalaya,Sohra,Seven Sisters Falls,Nature,Cheap,4.8,Seven segmented waterfalls plunging over the limestone cliffs.,Tungrymbai
+Meghalaya,East Khasi Hills,Laitlum Canyons,Nature,Cheap,4.9,Breathtaking mist-covered plunging gorges and deep valleys.,Smoked Meat
+Meghalaya,East Khasi Hills,Mawsynram,Nature,Mid-range,4.8,The current record holder for the highest rainfall in the world.,Dohneiiong
+Meghalaya,Shillong,Don Bosco Museum,Heritage,Mid-range,4.8,Seven-story museum covering the indigenous cultures of Northeast India.,Coffee
+Meghalaya,West Jaintia Hills,Nartiang Monoliths,Heritage,Cheap,4.8,The tallest and largest collection of monoliths in a single area.,Local Tribal Meals
+Meghalaya,Shillong,Khasi Heritage Village,Heritage,Cheap,4.7,Showcases traditional Khasi housing styles and cultural artifacts.,Pukhlein
+Meghalaya,Shillong,Dylan's Cafe,Food,Mid-range,4.8,Quirky Bob Dylan themed cafe known for great vibes and burgers.,Pork Burgers
+Meghalaya,Shillong,ML 05 Cafe,Food,Mid-range,4.7,Biker-themed aesthetic cafe surrounded by pine trees.,Waffles / Coffee
+Meghalaya,Shillong,Trattoria,Food,Cheap,4.8,The best local spot in Police Bazaar for authentic Khasi food.,Jadoh / Doh Khlieh
+Mizoram,Aizawl,Solomon's Temple,Religious,Cheap,4.8,Majestic white marble church and a major spiritual center.,Mizo Thali
+Mizoram,Aizawl,KV Paradise,Religious,Cheap,4.6,Often called the Taj Mahal of Mizoram - a beautiful memorial.,Sawhchiar
+Mizoram,Serchhip,Vantawng Falls,Nature,Cheap,4.9,Mizoram's highest uninterrupted waterfall - surrounded by bamboo forests.,Bamboo Shoot Stew
+Mizoram,Aizawl,Reiek Tlang (Peak),Nature,Mid-range,4.9,Stunning mountain offering panoramic views of valleys and Bangladesh plains.,Vawksa Rep (Pork)
+Mizoram,Lawngtlai,Phawngpui (Blue Mountain),Nature,Mid-range,4.9,Highest peak in Mizoram - famous for orchids and rhododendrons.,Sanpiau (Rice Porridge)
+Mizoram,Saitual,Tam Dil (Lake of Mustard),Nature,Cheap,4.8,Beautiful natural lake offering boating and serene forest walks.,Fried Fish
+Mizoram,Siaha,Palak Dil (Palak Lake),Nature,Cheap,4.8,Largest natural lake in the state - rich in unique wetland flora and fauna.,Bai (Veg Stew)
+Mizoram,Mamit,Dampa Tiger Reserve,Nature,Mid-range,4.8,Largest wildlife sanctuary in Mizoram - deep in the tropical forests.,Arsa Buhchiar
+Mizoram,Champhai,Murlen National Park,Nature,Mid-range,4.7,Dense sub-montane forest often compared to the Amazon.,Local Fruits
+Mizoram,Aizawl,Mizoram State Museum,Heritage,Cheap,4.7,Ethnographic museum showcasing the rich history and culture of Mizo tribes.,Tea and Snacks
+Mizoram,Champhai,Kawtchhuah Ropui,Heritage,Cheap,4.8,The Great Entrance - a cluster of mysterious ancient megaliths.,Chhum Han
+Mizoram,Aizawl,Sibuta Lung,Heritage,Cheap,4.6,Memorial stone erected by a tribal chief - steeped in local tragedy and folklore.,Mizo Pork Roast
+Mizoram,Aizawl,Red Pepper,Food,Mid-range,4.8,Highly rated restaurant serving authentic Mizo tribal delicacies.,Smoked Pork
+Mizoram,Aizawl,David's Kitchen,Food,Mid-range,4.7,Popular cafe and eatery known for a great mix of local and Asian cuisine.,Roasted Chicken
+Nagaland,Kohima,Kohima Cathedral,Religious,Cheap,4.8,Largest church in Asia with distinct traditional Naga architecture.,Naga Tea
+Nagaland,Dimapur,Dimapur Kalibari,Religious,Cheap,4.7,Prominent and peaceful Hindu temple in the heart of the city.,Prasad
+Nagaland,Kohima,Dzukou Valley,Nature,Mid-range,5.0,Breathtaking otherworldly valley known for the rare Dzukou Lily.,Smoked Pork with Bamboo
+Nagaland,Kohima,Japfu Peak,Nature,Mid-range,4.9,Second highest peak in Nagaland - offering challenging treks.,Axone (Fermented Soy)
+Nagaland,Phek,Shilloi Lake,Nature,Cheap,4.8,Foot-shaped lake surrounded by pine forests - steeped in local legends.,Galho
+Nagaland,Peren,Ntangki National Park,Nature,Mid-range,4.8,Dense rainforest home to hoolock gibbons and hornbills.,Roasted Meat
+Nagaland,Wokha,Doyang River,Nature,Cheap,4.7,Beautiful river valley famous as a roosting site for Amur Falcons.,Fresh River Fish
+Nagaland,Dimapur,Triple Falls,Nature,Cheap,4.6,Three-tiered waterfall plunging into a natural pool in Seithekima.,Naga Thali
+Nagaland,Kohima,Kohima War Cemetery,Heritage,Cheap,4.9,Beautifully maintained memorial for WWII soldiers from the Battle of Kohima.,Black Tea
+Nagaland,Kohima,Kisama Heritage Village,Heritage,Mid-range,4.9,The venue for the famous Hornbill Festival - showcasing all Naga tribes.,Rice Beer (Zutho)
+Nagaland,Kohima,Khonoma Green Village,Heritage,Mid-range,4.9,India's first green village - rich in history of Naga resistance against the British.,Pork Curry
+Nagaland,Dimapur,Kachari Ruins,Heritage,Cheap,4.7,Remnants of the ancient Kachari civilization featuring mushroom-domed pillars.,Sticky Rice
+Nagaland,Mon,Longwa Village,Heritage,Mid-range,4.8,Village of the Konyak headhunters - half in India and half in Myanmar.,Traditional Tribal Food
+Nagaland,Kohima,Naga Kitchen,Food,Mid-range,4.8,The best place to experience authentic and spicy Naga cuisine.,Pork with Bamboo Shoot
+Nagaland,Dimapur,Amaris,Food,Mid-range,4.7,Highly rated restaurant offering a great fusion of local and continental food.,Naga Style Chicken
+Odisha,Puri,Jagannath Temple,Religious,Cheap,5.0,One of the original Char Dham pilgrimage sites - incredibly sacred.,Mahaprasad (Abadha)
+Odisha,Bhubaneswar,Lingaraj Temple,Religious,Cheap,4.9,Magnificent 11th-century Shiva temple - the largest in the city.,Temple Prasad
+Odisha,Bhubaneswar,Mukteswara Temple,Religious,Cheap,4.8,Known as the Gem of Odisha architecture for its exquisite arch.,Chhena Poda
+Odisha,Puri,Gundicha Temple,Religious,Cheap,4.8,The destination of the famous Rath Yatra chariot festival.,Khaja
+Odisha,Kendrapada,Baladevjew Temple,Religious,Cheap,4.7,Historic temple known as the Tulasi Khetra of Odisha.,Rasabali
+Odisha,Puri,Chilika Lake,Nature,Mid-range,4.9,Asia's largest brackish water lagoon - famous for Irrawaddy dolphins.,Chilika Crab / Prawns
+Odisha,Kendrapada,Bhitarkanika National Park,Nature,Mid-range,4.9,Massive mangrove forest home to giant saltwater crocodiles.,Fish Curry
+Odisha,Mayurbhanj,Simlipal National Park,Nature,Expensive,4.9,Tiger reserve and biosphere famous for melanistic (black) tigers.,Mudhi Mansa
+Odisha,Balasore,Chandipur Beach,Nature,Cheap,4.8,Unique hide and seek beach where the sea recedes by 5 kilometers.,Seafood Fry
+Odisha,Keonjhar,Sanaghagara Waterfall,Nature,Cheap,4.7,Beautiful and serene waterfall surrounded by lush green forests.,Dalma
+Odisha,Koraput,Deomali Peak,Nature,Mid-range,4.8,The highest mountain peak in Odisha - offering stunning valley views.,Mandia (Ragi) Soup
+Odisha,Konark,Konark Sun Temple,Heritage,Cheap,5.0,UNESCO site - a massive 13th-century stone chariot dedicated to the Sun God.,Seafood Thali
+Odisha,Bhubaneswar,Udayagiri and Khandagiri Caves,Heritage,Cheap,4.8,Ancient rock-cut Jain caves dating back to the 2nd century BCE.,Rasgulla
+Odisha,Bhubaneswar,Dhauli Shanti Stupa,Heritage,Cheap,4.8,White peace pagoda marking the site of the historic Kalinga War.,Pakhala Bhata
+Odisha,Cuttack,Barabati Fort,Heritage,Cheap,4.6,14th-century Ganga dynasty fort ruins on the Mahanadi river.,Dahibara Aloodum
+Odisha,Bhubaneswar,Dalma Restaurant,Food,Mid-range,4.8,Iconic restaurant serving the most authentic traditional Odia thali.,Dalma / Mutton Curry
+Odisha,Bhubaneswar,Odisha Hotel,Food,Mid-range,4.8,Highly rated spot for experiencing a grand - traditional Odia feast.,Pakhala / Fish Besara
+Odisha,Cuttack,Raghu Dahibara Aloodum,Food,Cheap,4.9,Legendary street food vendor - a must-visit for local flavors.,Dahibara Aloodum
+Odisha,Bhubaneswar,Pahala Market,Food,Cheap,4.9,A highway stretch famous entirely for serving warm - fresh Rasgullas.,Pahala Rasgulla
+Punjab,Amritsar,Golden Temple (Harmandir Sahib),Religious,Cheap,5.0,The holiest shrine in Sikhism - featuring stunning gold architecture.,Kada Prasad / Langar
+Punjab,Amritsar,Akal Takht,Religious,Cheap,5.0,The highest temporal seat of Sikh authority - facing the Golden Temple.,Langar
+Punjab,Anandpur Sahib,Takht Sri Kesgarh Sahib,Religious,Cheap,5.0,The historic birthplace of the Khalsa Panth.,Kada Prasad
+Punjab,Talwandi Sabo,Takht Sri Damdama Sahib,Religious,Cheap,5.0,One of the five Takhts of Sikhism - where the Guru Granth Sahib was completed.,Langar
+Punjab,Fatehgarh Sahib,Gurudwara Sri Fatehgarh Sahib,Religious,Cheap,5.0,Marks the site of the martyrdom of the younger sons of Guru Gobind Singh.,Langar
+Punjab,Patiala,Gurudwara Sri Dukhniwaran Sahib,Religious,Cheap,4.8,Highly revered Gurudwara known for its healing qualities.,Karah Prasad
+Punjab,Jalandhar,Devi Talab Mandir,Religious,Cheap,4.8,An ancient and prominent 200-year-old Hindu temple.,Halwa / Puri
+Punjab,Amritsar,Gurudwara Bir Baba Budha Sahib,Religious,Cheap,4.8,Famous shrine where devotees seek blessings for children.,Missi Roti / Onion
+Punjab,Jagraon (Ludhiana),Gurudwara Nanaksar,Religious,Cheap,4.8,Famous for its unique architecture and deep devotion.,Langar / Kheer
+Punjab,Moga,Gurudwara Nanaksar Sahib,Religious,Cheap,4.8,Spiritual center founded by the revered Baba Nand Singh.,Langar
+Punjab,Muktsar,Sri Darbar Sahib (Muktsar Sahib),Religious,Cheap,4.8,Famous site of the massive Maghi Mela festival.,Langar
+Punjab,Amritsar,Mata Lal Devi Mandir,Religious,Cheap,4.7,Unique temple resembling the Vaishno Devi cave shrine.,Prasad / Ladoo
+Punjab,Amritsar,Durgiana Mandir,Religious,Cheap,4.7,Beautiful Hindu temple structurally resembling the Golden Temple.,Ladoo / Peda
+Punjab,Patiala,Kali Mata Mandir,Religious,Cheap,4.7,Important temple built by the Maharaja of Patiala in 1936.,Peda / Barfi
+Punjab,Beas (Amritsar),Dera Baba Jaimal Singh (Radha Soami),Religious,Cheap,4.7,Massive - impeccably maintained headquarters of the Radha Soami sect.,Organic Langar
+Punjab,Amritsar,Ram Tirath Temple,Religious,Cheap,4.6,Ancient ashram believed to be the birthplace of Luv and Kush.,Kheer
+Punjab,Pathankot,Mukteshwar Mahadev Temple,Religious,Cheap,4.6,Ancient rock-cut cave temples situated on the banks of the Ravi River.,Fruits / Milk
+Punjab,Nakodar,Dera Baba Murad Shah Ji,Religious,Cheap,4.6,Famous Sufi shrine attracting followers from all religions.,Ladoo / Green Chadar
+Punjab,Gurdaspur,Shri Pindori Dham,Religious,Cheap,4.6,Historic Vaishnavite establishment known for its rich architecture.,Prasad
+Punjab,Amritsar,Wagah Border,Heritage,Cheap,4.9,Famous for the daily military Beating Retreat ceremony.,Paneer Tikka
+Punjab,Amritsar,Jallianwala Bagh,Heritage,Cheap,4.8,Historic memorial park marking the tragic 1919 massacre.,Lassi / Kulcha
+Punjab,Mohali,PCA Stadium,Heritage,Cheap,4.8,World-class international cricket stadium in Punjab.,Popcorn
+Punjab,Amritsar,Partition Museum,Heritage,Cheap,4.7,The world's first museum dedicated entirely to the Partition of 1947.,Amritsari Kulcha
+Punjab,Amritsar,Gobindgarh Fort,Heritage,Cheap,4.7,Historic military fort offering 7D shows and cultural events.,Tandoori Chicken
+Punjab,Kapurthala (Jalandhar),Pushpa Gujral Science City,Heritage,Mid-range,4.7,Massive educational science museum and planetarium.,Canteen Food
+Punjab,Ludhiana,Maharaja Ranjit Singh War Museum,Heritage,Cheap,4.7,Showcases Punjab's rich military history and artifacts.,Snacks
+Punjab,New Chandigarh,Mullanpur Cricket Stadium,Heritage,Cheap,4.7,Newly constructed modern international cricket venue.,Snacks
+Punjab,Amritsar,Sadda Pind,Heritage,Mid-range,4.6,A living museum village showcasing authentic Punjabi culture.,Makki Roti Saag
+Punjab,Jalandhar,Rangla Punjab Haveli,Heritage,Mid-range,4.6,Traditional village theme resort with cultural performances.,Sarson Saag
+Punjab,Patiala,Sheesh Mahal (Moti Bagh Palace),Heritage,Cheap,4.6,Beautiful Palace of Mirrors built by Maharaja Narinder Singh.,Patiala Chicken
+Punjab,Ludhiana,Phillaur Fort,Heritage,Cheap,4.5,Historical fort designed by French generals - now a police academy.,Tea
+Punjab,Ludhiana,Punjab Agricultural University Museum,Heritage,Cheap,4.5,Museum preserving the traditional rural history of Punjab.,Lassi
+Punjab,Zirakpur,Chhatbir Zoo,Nature,Cheap,5.0,Massive zoological park famous for its lion safari.,Ice Cream
+Punjab,Chandigarh,Sukhna Lake,Nature,Cheap,4.7,Man-made reservoir offering boating and a peaceful promenade.,Chana Kulcha
+Punjab,Pathankot,Ranjit Sagar Dam,Nature,Cheap,4.6,Scenic and massive hydroelectric dam on the Ravi river.,Pakoras
+Punjab,Jalandhar,Wonderland Theme Park,Nature,Mid-range,4.6,Popular family amusement and water park.,Fast Food
+Punjab,Ludhiana,Hardy’s World,Nature,Mid-range,4.5,Large amusement park situated on the highway.,Pizza / Burger
+Punjab,Mohali,Thunderzone,Nature,Mid-range,4.5,Thrilling water park and amusement rides.,Snacks
+Punjab,Fazilka,Abohar Wildlife Sanctuary,Nature,Cheap,4.4,Open sanctuary famous for its Black Buck population.,Vegetarian Thali
+Punjab,Patiala,Bir Moti Bagh Wildlife Sanctuary,Nature,Cheap,4.3,Former royal hunting grounds turned into a deer park.,Snacks
+Punjab,Jalandhar,Haveli (Jalandhar-Phagwara Highway),Food,Mid-range,4.7,The original - iconic highway spot for pure Punjabi food.,Thali / Lassi
+Punjab,Amritsar,Haveli (Amritsar),Food,Mid-range,4.6,Extravagant traditional dining experience near the city center.,Amritsari Kulcha
+Punjab,Amritsar,Bharawan Da Dhaba,Food,Mid-range,4.7,Over 100-year-old legendary dhaba near the Golden Temple.,Makhaan Chana / Kulcha
+Rajasthan,Pushkar,Brahma Temple,Religious,Cheap,4.9,The most prominent temple in the world dedicated to Lord Brahma.,Malpua
+Rajasthan,Deshnoke,Karni Mata Temple,Religious,Cheap,4.8,The famous Rat Temple where thousands of holy rats roam freely.,Bikaneri Bhujia
+Rajasthan,Ajmer,Ajmer Sharif Dargah,Religious,Cheap,4.9,The revered tomb of Sufi saint Moinuddin Chishti.,Biryani / Sohan Halwa
+Rajasthan,Mount Abu,Dilwara Temples,Religious,Cheap,5.0,Spectacular Jain temples known for the finest marble carvings in the world.,Jain Thali
+Rajasthan,Jaipur,Govind Dev Ji Temple,Religious,Cheap,4.8,Highly revered Krishna temple located within the City Palace complex.,Ghevar
+Rajasthan,Sawai Madhopur,Ranthambore National Park,Nature,Expensive,5.0,One of the best places in India to spot wild tigers in their natural habitat.,Junglee Maas
+Rajasthan,Jaisalmer,Sam Sand Dunes (Thar Desert),Nature,Mid-range,4.9,The quintessential desert experience with camel safaris and sunsets.,Ker Sangri
+Rajasthan,Bharatpur,Keoladeo National Park,Nature,Mid-range,4.9,UNESCO site and one of the world's most important bird sanctuaries.,Poha / Jalebi
+Rajasthan,Udaipur,Pichola Lake,Nature,Mid-range,4.9,Iconic artificial freshwater lake featuring the floating Taj Lake Palace.,Mewari Thali
+Rajasthan,Mount Abu,Nakki Lake,Nature,Cheap,4.7,Serene lake in Rajasthan's only hill station - surrounded by hills.,Rabri
+Rajasthan,Jaipur,Amber Fort (Amer),Heritage,Mid-range,5.0,UNESCO site - a massive - stunning hilltop palace complex of red sandstone.,Laal Maas
+Rajasthan,Jodhpur,Mehrangarh Fort,Heritage,Mid-range,5.0,One of the largest and most formidable forts in India - overlooking the Blue City.,Mirchi Bada
+Rajasthan,Jaisalmer,Jaisalmer Fort (Sonar Quila),Heritage,Cheap,4.9,UNESCO site - one of the very few living forts in the world.,Dal Baati Churma
+Rajasthan,Rajsamand,Kumbhalgarh Fort,Heritage,Mid-range,4.9,UNESCO site featuring the second longest continuous wall in the world.,Rajasthani Thali
+Rajasthan,Udaipur,City Palace,Heritage,Expensive,4.9,Massive ornate palace complex blending Rajput and Mughal architecture.,Mohan Maas
+Rajasthan,Chittorgarh,Chittorgarh Fort,Heritage,Cheap,4.9,UNESCO site - the largest fort in India known for tales of Rajput bravery.,Gatte Ki Sabzi
+Rajasthan,Jaipur,Hawa Mahal,Heritage,Cheap,4.8,The iconic Palace of Winds with its famous honeycomb facade.,Pyaz Kachori
+Rajasthan,Jaipur,Jantar Mantar,Heritage,Cheap,4.8,UNESCO site featuring the world's largest stone astronomical sundial.,Lassi
+Rajasthan,Jaipur,Chokhi Dhani,Food,Expensive,4.9,The ultimate Rajasthani village-themed cultural and dining experience.,Grand Rajasthani Thali
+Rajasthan,Jaipur,Rawat Mishthan Bhandar,Food,Mid-range,4.9,Legendary spot - arguably the best place in the state for Kachoris.,Mawa Kachori
+Rajasthan,Jaipur,Laxmi Mishthan Bhandar (LMB),Food,Expensive,4.8,Historic eatery in the old city famous for traditional sweets and meals.,Paneer Ghevar
+Rajasthan,Jodhpur,Gypsy Dining Hall,Food,Mid-range,4.8,Famous for serving a massive - highly-rated traditional Rajasthani thali.,Dal Baati
+Sikkim,Gangtok,Rumtek Monastery,Religious,Cheap,4.9,One of the most sacred and largest monasteries in Sikkim.,Thukpa
+Sikkim,Namchi,Char Dham (Siddhesvara Dham),Religious,Cheap,4.8,Massive pilgrim center featuring replicas of the four dhams.,Momos
+Sikkim,Ravangla,Buddha Park (Tathagata Tsal),Religious,Cheap,4.9,Stunning 130-foot high Buddha statue offering mountain views.,Phagshapa (Pork)
+Sikkim,Pelling,Pemayangtse Monastery,Religious,Cheap,4.8,One of the oldest and premier monasteries of the Nyingma order.,Butter Tea
+Sikkim,Gangtok,Enchey Monastery,Religious,Cheap,4.7,Peaceful 200-year-old monastery surrounded by tall pine trees.,Sel Roti
+Sikkim,Gangtok,Hanuman Tok,Religious,Cheap,4.8,Hilltop Hindu temple maintained by the Indian Army with Kanchenjunga views.,Prasad
+Sikkim,Gangtok,Ganesh Tok,Religious,Cheap,4.6,Small temple offering panoramic views of Gangtok city.,Tea/Snacks
+Sikkim,West Sikkim,Tashiding Monastery,Religious,Cheap,4.8,Highly sacred hilltop monastery central to Sikkimese Buddhism.,Local Butter Tea
+Sikkim,Gangtok,Ranka Monastery (Lingdum),Religious,Cheap,4.8,Beautiful modern monastery known for its intricate Tibetan architecture.,Sha Phaley
+Sikkim,Lachen,Gurudongmar Lake,Nature,Mid-range,5.0,One of the highest lakes in the world at 17800 feet.,Maggi / Hot Soup
+Sikkim,Gangtok,Tsomgo Lake (Changu Lake),Nature,Mid-range,4.9,Glacial lake that changes colors with the seasons.,Yak Cheese (Chhurpi)
+Sikkim,Yumthang,Valley of Flowers,Nature,Mid-range,4.9,Breathtaking valley filled with hot springs and rhododendrons.,Thukpa
+Sikkim,Pelling,Khecheopalri Lake,Nature,Cheap,4.8,Highly sacred wishing lake where birds clear fallen leaves.,Local Rice Beer
+Sikkim,Lachung,Zero Point (Yumesamdong),Nature,Expensive,4.8,High-altitude snow-clad valley near the Chinese border.,Black Tea / Momos
+Sikkim,Pelling,Kanchenjunga Waterfalls,Nature,Cheap,4.7,Massive perennial waterfall hidden in the thick forest.,Roasted Corn
+Sikkim,North Sikkim,Khangchendzonga National Park,Nature,Expensive,5.0,UNESCO mixed heritage site covering 25% of Sikkim.,Camp Food
+Sikkim,Yuksom,Goecha La Trek Base,Nature,Expensive,4.9,Base for the spectacular trek offering close-up Kanchenjunga views.,Trekker's Stew
+Sikkim,Gangtok,Tashi Viewpoint,Nature,Cheap,4.7,Famous spot to catch the sunrise over the Himalayan peaks.,Coffee / Maggi
+Sikkim,Gangtok,Nathula Pass,Heritage,Mid-range,4.9,Historic Old Silk Route pass connecting India to Tibet.,Canteen Samosa
+Sikkim,Gangtok,Baba Harbhajan Singh Temple,Heritage,Cheap,4.8,Memorial shrine dedicated to an Indian army soldier.,Tea / Biscuits
+Sikkim,Pelling,Rabdentse Ruins,Heritage,Cheap,4.7,The archeological ruins of the second capital of Sikkim.,Pork Curry
+Sikkim,Gangtok,Namgyal Institute of Tibetology,Heritage,Cheap,4.8,Premier institute researching Tibetan language and culture.,Coffee
+Sikkim,Yuksom,Coronation Throne of Norbugang,Heritage,Cheap,4.6,Stone throne where the first Chogyal (king) of Sikkim was crowned.,Local Thali
+Sikkim,Gangtok,MG Marg,Food,Mid-range,4.9,The heart of Gangtok; a vehicle-free - extremely clean food street.,Sha Phaley
+Sikkim,Gangtok,Taste of Tibet,Food,Mid-range,4.8,Legendary restaurant serving authentic Tibetan cuisine.,Pork Momos
+Sikkim,Gangtok,Roll House,Food,Cheap,4.8,Famous tiny alley shop serving incredible hot rolls and momos.,Paneer Roll
+Sikkim,Gangtok,Mu Kimchi,Food,Expensive,4.7,Highly rated authentic Korean restaurant in the Himalayas.,Korean BBQ
+Tamil Nadu,Madurai,Meenakshi Amman Temple,Religious,Cheap,5.0,A sprawling historic masterpiece of Dravidian architecture.,Jigarthanda
+Tamil Nadu,Thanjavur,Brihadeeswarar Temple,Religious,Cheap,5.0,UNESCO site; a 1000-year-old massive Chola dynasty temple.,Pongal
+Tamil Nadu,Rameswaram,Ramanathaswamy Temple,Religious,Cheap,5.0,Famous Char Dham site boasting the longest temple corridor.,Meals on Banana Leaf
+Tamil Nadu,Kanyakumari,Kumari Amman Temple,Religious,Cheap,4.8,Sacred temple where the goddess is said to protect the shores.,Banana Chips
+Tamil Nadu,Chidambaram,Thillai Nataraja Temple,Religious,Cheap,4.8,Ancient temple where Lord Shiva is worshipped as the cosmic dancer.,Puliyodarai
+Tamil Nadu,Kanchipuram,Kailasanathar Temple,Religious,Cheap,4.8,The oldest historical structure in Kanchipuram.,Kanchipuram Idli
+Tamil Nadu,Tiruchirappalli,Sri Ranganathaswamy Temple,Religious,Cheap,4.9,India's largest functioning Hindu temple complex.,Temple Prasadam
+Tamil Nadu,Tiruvannamalai,Arunachalesvara Temple,Religious,Cheap,4.9,Massive temple at the base of the holy Arunachala hill.,Sweet Pongal
+Tamil Nadu,Palani,Palani Murugan Temple,Religious,Cheap,4.9,One of the Six Abodes of Murugan - accessed by steps or winch.,Panchamirtham
+Tamil Nadu,Chennai,Kapaleeshwarar Temple,Religious,Cheap,4.8,Iconic 7th-century Shiva temple in Mylapore.,Filter Coffee
+Tamil Nadu,Velankanni,Basilica of Our Lady of Good Health,Religious,Cheap,4.9,One of the country's most revered Catholic pilgrimage centers.,Seafood
+Tamil Nadu,Nagapattinam,Nagore Dargah,Religious,Cheap,4.8,500-year-old Sufi shrine revered by multiple faiths.,Biryani
+Tamil Nadu,Ooty,Ooty Lake & Botanical Gardens,Nature,Mid-range,4.8,Queen of Hill Stations known for rolling tea gardens.,Homemade Chocolates
+Tamil Nadu,Kodaikanal,Kodai Lake & Coaker's Walk,Nature,Mid-range,4.8,Misty Princess of Hill Stations with pine forests and lakes.,Filter Coffee
+Tamil Nadu,Mudumalai,Mudumalai National Park,Nature,Expensive,4.8,Premier tiger reserve sharing borders with Kerala and Karnataka.,South Indian Thali
+Tamil Nadu,Yercaud,Emerald Lake,Nature,Mid-range,4.7,Peaceful lesser-known hill station nestled in the Shevaroys range.,Bonda / Tea
+Tamil Nadu,Dhanushkodi,Dhanushkodi Beach Point,Nature,Cheap,4.9,Eerie yet beautiful Ghost Town destroyed by a 1964 cyclone.,Seafood Catch
+Tamil Nadu,Coonoor,Sim's Park & Dolphin's Nose,Nature,Mid-range,4.8,Quieter alternative to Ooty with spectacular valley views.,Tea / Spices
+Tamil Nadu,Dharmapuri,Hogenakkal Falls,Nature,Cheap,4.7,The Niagara of India known for coracle boat rides.,Fresh Fried Fish
+Tamil Nadu,Chidambaram,Pichavaram Mangrove Forest,Nature,Mid-range,4.8,World's second-largest mangrove forest explored via rowboats.,Seafood
+Tamil Nadu,Tenkasi,Courtallam Falls,Nature,Cheap,4.7,The Spa of South India with mineral-rich waterfalls.,Parotta
+Tamil Nadu,Chennai,Marina Beach,Nature,Cheap,4.6,India's longest natural urban beach.,Sundal / Bajji
+Tamil Nadu,Mahabalipuram,Shore Temple & Pancha Rathas,Heritage,Cheap,4.9,UNESCO site featuring 7th-century rock-cut monuments by the sea.,Fish Fry
+Tamil Nadu,Ooty,Nilgiri Mountain Railway,Heritage,Mid-range,4.9,UNESCO site; a historic scenic narrow-gauge toy train ride.,Vada / Tea
+Tamil Nadu,Chennai,Fort St. George,Heritage,Cheap,4.6,The first English fortress in India - built in 1644.,Chicken Chettinad
+Tamil Nadu,Kanyakumari,Vivekananda Rock Memorial,Heritage,Cheap,4.9,Iconic monument on a rock island where three oceans meet.,Thali
+Tamil Nadu,Madurai,Thirumalai Nayakkar Mahal,Heritage,Cheap,4.8,17th-century palace showcasing Dravidian and Rajput styles.,Jigarthanda
+Tamil Nadu,Sivaganga,Chettinad Mansions (Karaikudi),Heritage,Mid-range,4.8,Palatial heritage homes known for teak pillars and athangudi tiles.,Chettinad Chicken
+Tamil Nadu,Villupuram,Gingee Fort,Heritage,Cheap,4.7,Known as the Troy of the East due to its impregnable architecture.,Lemon Rice
+Tamil Nadu,Chennai,Murugan Idli Shop,Food,Cheap,4.8,The undisputed king of soft fluffy idlis and podi in Chennai.,Podi Idli
+Tamil Nadu,Madurai,Kumar Mess,Food,Mid-range,4.8,Legendary spot famous for rich spicy Chettinad meat dishes.,Mutton Chukka
+Tamil Nadu,Dindigul,Thalappakatti Biriyani,Food,Mid-range,4.7,Historic outlet serving the uniquely spiced Seeraga Samba biryani.,Dindigul Biryani
+Tamil Nadu,Chennai,Saravana Bhavan (Original),Food,Mid-range,4.8,Global chain serving quintessential Tamil vegetarian meals.,Mini Tiffin
+Tamil Nadu,Chennai,Ratna Cafe,Food,Cheap,4.8,World-famous for its massive bucket of sweet thick Sambar.,Idli Sambar
+Tamil Nadu,Chennai,Nair Mess,Food,Cheap,4.7,Cult-favorite hidden gem for incredible non-veg meals.,Vanjaram Fish Fry
+Telangana,Bhadradri,Bhadrachalam Temple,Religious,Cheap,4.9,Famous Lord Rama temple located on the banks of the Godavari.,Pulihora
+Telangana,Warangal,Thousand Pillar Temple,Religious,Cheap,4.8,Historic Kakatiya dynasty temple shaped like a star.,Sarva Pindi
+Telangana,Yadadri,Yadagirigutta Temple,Religious,Cheap,4.8,Extensively renovated grand hilltop cave temple of Lord Narasimha.,Laddoo
+Telangana,Hyderabad,Birla Mandir,Religious,Cheap,4.8,Brilliant white marble temple overlooking Hussain Sagar lake.,South Indian Meals
+Telangana,Hyderabad,Mecca Masjid,Religious,Cheap,4.7,One of India's oldest and largest mosques near the Charminar.,Lukhmi
+Telangana,Hyderabad,Chilkur Balaji Temple,Religious,Cheap,4.8,The Visa Balaji temple known for granting foreign travel wishes.,Prasad
+Telangana,Nirmal,Gnana Saraswati Temple (Basar),Religious,Cheap,4.8,One of the very few temples dedicated to Goddess Saraswati.,Pulihora
+Telangana,Hyderabad,Sanghi Temple,Religious,Cheap,4.7,Beautiful Chola-Mughal style temple complex on a hillock.,Tamarind Rice
+Telangana,Hyderabad,Hussain Sagar Lake,Nature,Cheap,4.8,Heart-shaped lake known for the massive monolithic Buddha statue.,Mirchi Bajji
+Telangana,Mulugu,Bogatha Waterfall,Nature,Cheap,4.7,The Niagara of Telangana - spectacular during the monsoons.,Bamboo Chicken
+Telangana,Mahabubnagar,Pillalamarri Banyan Tree,Nature,Cheap,4.6,An 800-year-old massive banyan tree covering over 4 acres.,Sakinalu
+Telangana,Amrabad,Amrabad Tiger Reserve,Nature,Mid-range,4.7,India's second-largest tiger reserve in the Nallamala Hills.,Local Thali
+Telangana,Adilabad,Kuntala Waterfall,Nature,Cheap,4.8,The highest waterfall in Telangana - hidden in dense forests.,Spicy Chicken
+Telangana,Warangal,Pakhal Lake,Nature,Cheap,4.7,Scenic man-made lake constructed in 1213 AD by the Kakatiyas.,Fish Curry
+Telangana,Mulugu,Laknavaram Lake,Nature,Mid-range,4.8,Stunning lake surrounded by green hills featuring suspension bridges.,Bamboo Shoot Stew
+Telangana,Vikarabad,Ananthagiri Hills,Nature,Cheap,4.6,Dense forest hills and the birthplace of the Musi river.,Roasted Corn
+Telangana,Hyderabad,Charminar,Heritage,Cheap,4.9,The iconic 16th-century global symbol of Hyderabad.,Irani Chai / Osmania Biscuits
+Telangana,Hyderabad,Golconda Fort,Heritage,Mid-range,4.9,Massive fortified citadel known for its magical acoustics.,Keema Samosa
+Telangana,Mulugu,Ramappa Temple,Heritage,Cheap,4.9,UNESCO site; an architectural marvel featuring floating bricks.,Malidalu
+Telangana,Hyderabad,Chowmahalla Palace,Heritage,Cheap,4.8,Magnificent palace of the Nizams - featuring grand courtyards.,Qubani Ka Meetha
+Telangana,Hyderabad,Salar Jung Museum,Heritage,Cheap,4.8,One of the largest art museums in the world by a single collector.,Haleem
+Telangana,Hyderabad,Qutb Shahi Tombs,Heritage,Cheap,4.8,Grand domed tombs of the founding dynasty of Hyderabad.,Lukhmi
+Telangana,Warangal,Warangal Fort & Kala Thoranam,Heritage,Cheap,4.7,13th-century fort ruins featuring the iconic stone archway.,Jowar Roti
+Telangana,Hyderabad,Falaknuma Palace,Heritage,Expensive,5.0,Scorpion-shaped royal palace - now a super-luxury Taj hotel.,Hyderabadi Fine Dining
+Telangana,Hyderabad,Paradise Biryani,Food,Mid-range,4.8,The most world-renowned restaurant for Hyderabadi Dum Biryani.,Hyderabadi Biryani
+Telangana,Hyderabad,Hotel Shadab,Food,Mid-range,4.8,Legendary spot in the Old City famous for its rich authentic flavors.,Mutton Biryani / Nihari
+Telangana,Hyderabad,Nimrah Cafe & Bakery,Food,Cheap,4.9,Iconic cafe next to Charminar - the ultimate tea and biscuit stop.,Irani Chai
+Telangana,Hyderabad,Shah Ghouse,Food,Mid-range,4.8,Massive favorite among locals - especially for late-night Haleem.,Haleem
+Telangana,Hyderabad,Ram Ki Bandi,Food,Cheap,4.8,Legendary midnight street cart famous for buttery spicy dosas.,Cheese Butter Dosa
+Tripura,Udaipur,Tripura Sundari Temple (Matabari),Religious,Cheap,5.0,Highly revered 500-year-old Shakti Peeth built in Bengali hut style.,Peda
+Tripura,Agartala,Jagannath Temple,Religious,Cheap,4.8,Orange-hued intricately designed temple adjacent to Ujjayanta Palace.,Khichuri
+Tripura,Agartala,Chaturdasha Temple,Religious,Cheap,4.7,Historic temple dedicated to fourteen deities - site of Kharchi Puja.,Prasad
+Tripura,Kasba,Kasba Kalibari,Religious,Cheap,4.7,15th-century temple situated right on the border of Bangladesh.,Prasad
+Tripura,Sepahijala,Sepahijala Wildlife Sanctuary,Nature,Cheap,4.8,Biodiversity hotspot famous for the endangered spectacled monkey.,Local Fruits
+Tripura,North Tripura,Jampui Hills,Nature,Mid-range,4.9,The Land of Eternal Spring - famous for its orange orchards.,Pork Curry
+Tripura,Gomati,Dumboor Lake,Nature,Mid-range,4.7,Massive picturesque lake containing 48 small islands.,Fried Fish
+Tripura,Trishna,Bison National Park (Rajbari),Nature,Mid-range,4.8,Dense wildlife sanctuary famous for restoring the Indian Gaur (Bison).,Bamboo Shoot Stew
+Tripura,Agartala,Ujjayanta Palace,Heritage,Cheap,4.9,Majestic former royal palace - now a state museum.,Mui Borok (Tripuri Food)
+Tripura,Melaghar,Neermahal (Lake Palace),Heritage,Mid-range,4.9,India's largest water palace - floating gracefully on Rudrasagar Lake.,Awandru (Rice Flour Soup)
+Tripura,Kailashahar,Unakoti Rock Carvings,Heritage,Cheap,5.0,Massive ancient rock-cut reliefs of Lord Shiva and other deities.,Chakhwi (Pork & Bamboo)
+Tripura,Belonia,Pilak Archaeological Site,Heritage,Cheap,4.7,Ancient 8th-century ruins revealing Buddhist and Hindu sculptures.,Mui Borok
+Tripura,Agartala,Heritage Park,Heritage,Cheap,4.8,A peaceful park showcasing miniatures of Tripura's heritage sites.,Wahan Mosdeng
+Tripura,Agartala,Tripura Government Museum,Heritage,Cheap,4.7,Houses rare stone carvings - old coins - and archaeological artifacts.,Tea
+Tripura,Agartala,Polo Towers Restaurant,Food,Expensive,4.7,Fine-dining spot known for its mix of local Tripuri and global food.,Kosha Mangsho
+Tripura,Agartala,Shankar Hotel,Food,Cheap,4.6,Highly rated local eatery serving the best authentic Bengali thalis.,Fish Thali
+Tripura,Agartala,Eatopia Zannat,Food,Mid-range,4.6,Popular multi-cuisine restaurant known for its vibrant ambiance.,Mutton Biryani
+Uttarakhand,Rudraprayag,Kedarnath Temple (Jyotirlinga),Religious,Cheap,5.0,Highly revered Jyotirlinga surrounded by snow-capped peaks.,Prasad / Temple Food
+Uttarakhand,Chamoli,Badrinath Temple (Char Dham),Religious,Cheap,5.0,Dedicated to Lord Vishnu - one of the most sacred temples in India.,Tulsi Prasad
+Uttarakhand,Uttarkashi,Gangotri Temple,Religious,Cheap,4.9,The sacred shrine marking the origin of the holy River Ganga.,Local Pahadi Meals
+Uttarakhand,Uttarkashi,Yamunotri Temple,Religious,Cheap,4.9,The source of the River Yamuna - accessed via a scenic trek.,Hot Springs Rice Prasad
+Uttarakhand,Haridwar,Har Ki Pauri (Ganga Aarti),Religious,Cheap,5.0,The most famous ghat on the Ganges - known for spectacular evening Aartis.,Aloo Puri / Jalebi
+Uttarakhand,Chopta (Rudraprayag),Tungnath Temple (Highest Shiva Temple),Religious,Cheap,5.0,The highest Shiva temple in the world - part of the Panch Kedar.,Maggi / Tea
+Uttarakhand,Nainital,Kainchi Dham (Neem Karoli Baba),Religious,Cheap,5.0,Spiritual ashram made famous worldwide by Steve Jobs and Mark Zuckerberg.,Ashram Prasad
+Uttarakhand,Chamoli,Hemkund Sahib Gurudwara,Religious,Cheap,4.9,High-altitude sacred Sikh shrine situated next to a glacial lake.,Langar
+Uttarakhand,Pithoragarh,Patal Bhuvaneshwar (Limestone Cave Temple),Religious,Cheap,4.9,Ancient mystical limestone cave featuring naturally formed rock stalagmites.,Local Thali
+Uttarakhand,Almora,Jageshwar Dham (Ancient Temples),Religious,Cheap,4.9,Complex of over 100 stone temples dating back to the 9th century.,Bal Mithai
+Uttarakhand,Rudraprayag,Madhyamaheshwar Temple (Panch Kedar),Religious,Cheap,4.9,Remote Panch Kedar temple nestled in a stunning green valley.,Trekker's Dal
+Uttarakhand,Chamoli,Rudranath Temple (Panch Kedar),Religious,Cheap,4.8,Sacred temple where Lord Shiva's face is worshipped.,Basic Trek Meals
+Uttarakhand,Chamoli,Kalpeshwar Temple (Panch Kedar),Religious,Cheap,4.8,The only Panch Kedar temple accessible throughout the entire year.,Tea / Dal Chawal
+Uttarakhand,Rishikesh,Triveni Ghat (Maha Aarti),Religious,Cheap,4.8,The biggest and most famous bathing ghat in Rishikesh.,Chotiwala Thali
+Uttarakhand,Almora,Kasar Devi Temple (Magnetic Zone),Religious,Cheap,4.8,Located on the Van Allen Belt - famous for its meditative energy.,Kumaoni Raita
+Uttarakhand,Srinagar (Pauri Garhwal),Dhari Devi Temple,Religious,Cheap,4.8,Temple dedicated to the fierce guardian deity of Uttarakhand.,Prasad
+Uttarakhand,Almora,Nanda Devi Temple,Religious,Cheap,4.7,Ancient temple honoring the patron goddess of the Chand Kings.,Singori Sweets
+Uttarakhand,Hanol (Dehradun),Mahasu Devta Temple,Religious,Cheap,4.8,Ancient culturally rich wooden temple on the banks of the Tons river.,Red Rice / Rajma
+Uttarakhand,Rishikesh,Parmarth Niketan Ashram,Religious,Cheap,4.7,Massive peaceful ashram on the banks of the Ganges.,Satvik Food
+Uttarakhand,Pauri Garhwal,Neelkanth Mahadev Temple,Religious,Cheap,4.7,Famous Shiva temple located deep within the forest near Rishikesh.,Lemon Water / Snacks
+Uttarakhand,Gopeshwar (Chamoli),Gopinath Temple,Religious,Cheap,4.7,Ancient temple standing out with its impressive stone architecture.,Pahadi Thali
+Uttarakhand,Bageshwar,Bagnath Temple,Religious,Cheap,4.6,15th-century Shiva temple located at the confluence of two rivers.,Jhangora Kheer
+Uttarakhand,Haridwar,Mansa Devi Temple,Religious,Cheap,4.6,Highly visited hilltop temple accessible by a scenic ropeway ride.,Peda Prasad
+Uttarakhand,Haridwar,Chandi Devi Temple,Religious,Cheap,4.6,Sister temple to Mansa Devi - perched on the Neel Parvat.,Ladoo
+Uttarakhand,Dehradun,Tapkeshwar Temple (Cave Shrine),Religious,Cheap,4.6,Cave temple where water naturally drips onto the Shiva Linga.,Prasad
+Uttarakhand,Dehradun,Forest Research Institute (FRI),Heritage,Cheap,4.9,Architectural marvel featuring Greco-Roman colonial styling.,Canteen Snacks
+Uttarakhand,Almora,Katarmal Sun Temple (9th Century),Heritage,Cheap,4.8,One of the very few ancient sun temples left in India.,Bal Mithai
+Uttarakhand,Bageshwar,Baijnath Temple Complex,Heritage,Cheap,4.8,12th-century stone temple complex by the Gomti river.,Mandua Ki Roti
+Uttarakhand,Ranikhet (Almora),Kumaon Regimental Centre Museum,Heritage,Cheap,4.8,Showcases the glorious history and war artifacts of the Kumaon Regiment.,Coffee
+Uttarakhand,Mussoorie,George Everest's House,Heritage,Cheap,4.7,Ruined estate of the man who measured Mount Everest - offering great views.,Tea / Maggi
+Uttarakhand,Dehradun,Kalsi Ashoka Rock Edict,Heritage,Cheap,4.7,The only Ashokan edict located in North India - dating to 250 BC.,Samosa
+Uttarakhand,Almora,Dwarahat Temples (Group of 55 Temples),Heritage,Cheap,4.7,Cluster of ancient elaborately carved stone temples.,Aloo Gutuk
+Uttarakhand,Dehradun,Robber's Cave (Guchhupani),Heritage,Cheap,4.6,Natural river cave formation famously used as a hideout by robbers.,Maggi / Tea
+Uttarakhand,Champawat,Banasur Ka Kila (Fort Ruins),Heritage,Cheap,4.6,Medieval fort tied to mythologies from the Mahabharata.,Pahadi Food
+Uttarakhand,Champawat,Abbott Mount (Haunted Heritage Estate),Heritage,Cheap,4.6,Beautiful British-era hill station - famously known for its haunted hospital.,Hot Soup
+Uttarakhand,Pithoragarh,Pithoragarh Fort,Heritage,Cheap,4.5,18th-century fort built by the Gurkhas offering valley views.,Tea / Snacks
+Uttarakhand,Chamoli,Chandpur Garhi Fort,Heritage,Cheap,4.5,The ancient capital of the Garhwal kingdom in ruins.,Local Thali
+Uttarakhand,Dehradun,Kalanga War Memorial,Heritage,Cheap,4.5,Dedicated to the bravery of the Gurkhas who fought the British.,Momos
+Uttarakhand,Chamoli,Valley of Flowers National Park,Nature,Mid-range,5.0,UNESCO site; a stunning high-altitude valley that bursts into colors.,Trekker's Food
+Uttarakhand,Nainital / Pauri,Jim Corbett National Park (Tiger Safari),Nature,Expensive,4.9,India's oldest national park - famous for its Bengal Tiger population.,Safari Camp Buffet
+Uttarakhand,Chamoli,Auli (Ski Resort & Ropeway),Nature,Expensive,4.9,India's premier ski destination offering close-up views of Nanda Devi.,Hot Chocolate / Pahadi Food
+Uttarakhand,Rudraprayag,Chopta (Mini Switzerland of India),Nature,Mid-range,4.9,Spectacular meadows surrounded by evergreen pine and cedar forests.,Rajma Chawal
+Uttarakhand,Pithoragarh,Munsiyari (Panchachuli Peaks View),Nature,Mid-range,4.9,Stunning hamlet offering the closest views of the Panchachuli range.,Bhatt Ki Churkani
+Uttarakhand,Uttarkashi,Kedarkantha Trek,Nature,Mid-range,4.9,One of the most popular winter snow treks in India.,Soup / Maggi
+Uttarakhand,Nainital,Naini Lake,Nature,Mid-range,4.8,Iconic mango-shaped freshwater lake situated in the heart of the town.,Momos / Corn
+Uttarakhand,Chamoli,Roopkund (Mystery Skeleton Lake),Nature,Expensive,4.8,High-altitude glacial lake famous for hundreds of ancient human skeletons.,Trekking Rations
+Uttarakhand,Rudraprayag,Deoria Tal (Lake with Chaukhamba view),Nature,Mid-range,4.9,Pristine lake reflecting the majestic Chaukhamba peaks in its waters.,Maggi / Paratha
+Uttarakhand,Uttarkashi,Dayara Bugyal (Alpine Meadows),Nature,Mid-range,4.8,Sprawling lush green alpine meadows perfect for camping.,Pahadi Dal
+Uttarakhand,Almora,Binsar Wildlife Sanctuary,Nature,Mid-range,4.8,Dense oak and rhododendron forest offering a 300km view of Himalayan peaks.,Kumaoni Thali
+Uttarakhand,Bageshwar,Pindari Glacier Trek,Nature,Expensive,4.9,Classic Himalayan trek leading to the magnificent Pindari glacier.,Local Trek Meals
+Uttarakhand,Bageshwar,Kausani (Trishul Peak View),Nature,Mid-range,4.8,Gandhi called it the Switzerland of India - known for its 300km wide peak views.,Tea / Snacks
+Uttarakhand,Uttarkashi,Harsil Valley,Nature,Mid-range,4.8,Unspoiled peaceful valley known for its apple orchards and the Bhagirathi river.,Apples / Rajma
+Uttarakhand,Tehri Garhwal,Tehri Dam (Water Sports),Nature,Mid-range,4.7,One of the highest dams in the world - now a hub for adventure water sports.,Pakoras
+Uttarakhand,Nainital,Bhimtal Lake,Nature,Mid-range,4.6,The largest lake in the Kumaon region - featuring a small island in the center.,Fish Fry
+Uttarakhand,Nainital,Sattal (Seven Interconnected Lakes),Nature,Mid-range,4.7,Unspoiled interconnected freshwater lakes - perfect for bird watching.,Tea / Biscuits
+Uttarakhand,Nainital,Naukuchiatal (Lake of Nine Corners),Nature,Mid-range,4.6,Deepest of all the lakes in the region - offering quiet boating experiences.,Sweet Corn
+Uttarakhand,Dehradun / Haridwar,Rajaji National Park,Nature,Mid-range,4.6,Tiger and elephant reserve spanning the Shivalik foothills.,Jungle Resort Food
+Uttarakhand,Chakrata (Dehradun),Tiger Falls,Nature,Mid-range,4.7,Magnificent 312-foot waterfall nestled in a serene forest setting.,Maggi
+Uttarakhand,Pauri Garhwal,Lansdowne Pine Forests,Nature,Mid-range,4.7,Extremely quiet clean cantonment town surrounded by thick oak and pine.,Tip N Top Snacks
+Uttarakhand,Pauri Garhwal,Khirsu (Quiet Hill Station),Nature,Cheap,4.8,Offbeat hamlet known for apple orchards and panoramic mountain views.,Gahat Ki Dal
+Uttarakhand,Nainital,Mukteshwar (Fruit Orchards),Nature,Mid-range,4.7,Scenic town famous for its 350-year-old Shiva temple and fruit orchards.,Fresh Fruits
+Uttarakhand,Tehri Garhwal,Dhanaulti Eco Park,Nature,Cheap,4.6,Lush park featuring tall deodar trees and excellent spots for kids and families.,Aloo Paratha
+Uttarakhand,Dehradun,Sahastradhara (Sulphur Springs),Nature,Cheap,4.5,Thousand fold spring - famous for its therapeutic sulphur water.,Bhel Puri
+Uttarakhand,Mussoorie,Kempty Falls,Nature,Mid-range,4.4,Mussoorie's most famous and highly visited tiered waterfall.,Fast Food
+Uttarakhand,Landour (Mussoorie),Landour Bakehouse,Food,Expensive,4.9,Historic 19th-century style bakery offering stunning mountain views.,Crepes / Coffee
+Uttarakhand,Dehradun / Mussoorie,Kalsang Friends Corner (Tibetan),Food,Mid-range,4.8,The absolute best spot for authentic Tibetan and Chinese food.,Momos / Thukpa
+Uttarakhand,Mussoorie,Lovely Omelette Centre,Food,Cheap,4.8,Famous tiny shop serving legendary cheese omelettes to huge crowds.,Cheese Omelette
+Uttarakhand,Rishikesh,The Beatles Cafe,Food,Mid-range,4.7,Iconic cafe paying tribute to The Beatles with great Ganga views.,Vegan Burgers
+Uttarakhand,Rishikesh,Devraj Coffee Corner (German Bakery),Food,Mid-range,4.7,Top-rated spot next to Lakshman Jhula for pastries and coffee.,Apple Strudel
+Uttarakhand,Landour (Mussoorie),Cafe Ivy,Food,Mid-range,4.7,Aesthetically pleasing cafe tucked away in the pine forests of Char Dukan.,Pizza / Waffles
+Uttarakhand,Nainital,Sakley's Restaurant & Pastry Shop,Food,Expensive,4.7,Legacy restaurant famous for its fine dining and legendary pastries.,Chocolate Eclairs
+Uttarakhand,Nainital,Cafe Chica,Food,Mid-range,4.7,Beautiful outdoor cafe set in a British-era heritage property.,Pasta
+Uttarakhand,Nainital,Sonam's Momos (Tibetan Market),Food,Cheap,4.7,The undisputed favorite street-food stall in the Nainital Tibetan market.,Mutton Momos
+Uttarakhand,Rishikesh,Shiva Cafe,Food,Mid-range,4.6,Chill spiritual vibe cafe perfect for backpackers and yogis.,Israeli Thali
+Uttarakhand,Nainital,Machan Restaurant,Food,Mid-range,4.6,Highly rated multi-cuisine restaurant located right on the Mall road.,Indian Mughlai
+Uttarakhand,Mussoorie,Little Llama Cafe,Food,Mid-range,4.6,Trendy cafe known for its cozy ambiance and great continental food.,Wood-fired Pizza
+Uttarakhand,Lansdowne,Tip N Top Cafe,Food,Mid-range,4.6,Government-run cafe offering the best panoramic viewpoints in Lansdowne.,Parathas
+Uttarakhand,Rishikesh,Chotiwala Restaurant,Food,Mid-range,4.5,Iconic family restaurant serving traditional Indian thalis since 1958.,Chotiwala Thali
+Uttar Pradesh,Varanasi,Kashi Vishwanath Temple,Religious,Cheap,5.0,The spiritual heart of India; one of the 12 Jyotirlingas.,Malaiyo / Lassi
+Uttar Pradesh,Varanasi,Dashashwamedh Ghat,Religious,Cheap,5.0,The most spectacular Ganga Aarti takes place here every evening.,Tamatar Chaat
+Uttar Pradesh,Ayodhya,Ram Janmabhoomi Mandir,Religious,Cheap,5.0,The highly revered birthplace of Lord Rama.,Ladoo
+Uttar Pradesh,Mathura,Krishna Janmasthan Temple,Religious,Cheap,4.9,The exact prison cell location where Lord Krishna was born.,Mathura Peda
+Uttar Pradesh,Vrindavan,Banke Bihari Temple,Religious,Cheap,4.9,Thronged by devotees - one of the holiest Krishna temples.,Kachori / Jalebi
+Uttar Pradesh,Vrindavan,Prem Mandir,Religious,Cheap,4.9,Spectacular white marble temple complex illuminated beautifully at night.,Rabri
+Uttar Pradesh,Prayagraj,Triveni Sangam,Religious,Cheap,4.8,Holy confluence of the Ganga - Yamuna - and mythical Saraswati.,Chole Samose
+Uttar Pradesh,Lakhimpur,Dudhwa National Park,Nature,Expensive,4.8,Massive Terai belt reserve protecting tigers - rhinos - and swamp deer.,Awadhi Thali
+Uttar Pradesh,Agra,Keetham Lake (Sur Sarovar),Nature,Cheap,4.7,Peaceful bird sanctuary housing a bear rescue facility.,Bedmi Puri
+Uttar Pradesh,Agra,Taj Mahal,Heritage,Mid-range,5.0,UNESCO site; the global symbol of love and a Wonder of the World.,Petha
+Uttar Pradesh,Agra,Agra Fort,Heritage,Mid-range,4.9,UNESCO site; a massive red sandstone Mughal fortress.,Mughlai Chicken
+Uttar Pradesh,Agra,Fatehpur Sikri,Heritage,Cheap,4.8,UNESCO site; the stunning abandoned Mughal capital featuring Buland Darwaza.,Bedmi Puri
+Uttar Pradesh,Lucknow,Bara Imambara,Heritage,Cheap,4.9,Massive architectural marvel famous for its intricate Bhool Bhulaiya (labyrinth).,Galouti Kebab
+Uttar Pradesh,Varanasi,Sarnath Stupa,Heritage,Cheap,4.9,Where Lord Buddha gave his very first sermon after enlightenment.,Samosa
+Uttar Pradesh,Lucknow,Rumi Darwaza,Heritage,Cheap,4.8,The iconic 60-foot tall Awadhi gateway of Lucknow.,Biryani
+Uttar Pradesh,Mirzapur,Chunar Fort,Heritage,Cheap,4.7,Historic fort on the banks of the Ganga - known for its secret tunnels.,Litti Chokha
+Uttar Pradesh,Jhansi,Jhansi Fort,Heritage,Cheap,4.8,Symbol of the First War of Independence and Rani Lakshmibai.,Bundeli Thali
+Uttar Pradesh,Lucknow,Tunday Kebabi,Food,Cheap,4.9,World-famous for melt-in-the-mouth - secret-spice Galouti Kebabs.,Galouti Kebab
+Uttar Pradesh,Lucknow,Idris Biryani,Food,Mid-range,4.8,Legendary spot serving Awadhi-style slow-cooked mutton biryani.,Mutton Biryani
+Uttar Pradesh,Varanasi,Blue Lassi Shop,Food,Cheap,4.8,A tiny - world-famous shop offering incredible fruit-flavored lassis.,Pomegranate Lassi
+Uttar Pradesh,Varanasi,Deena Chaat Bhandar,Food,Cheap,4.8,The absolute best spot for Banarasi Tamatar Chaat.,Tamatar Chaat
+West Bengal,Kolkata,Dakshineswar Kali Temple,Religious,Cheap,5.0,Grand 19th-century temple on the Hooghly river - linked to Ramakrishna.,Sandesh
+West Bengal,Howrah,Belur Math,Religious,Cheap,4.9,Headquarters of the Ramakrishna Mission - embracing all faiths.,Bhog
+West Bengal,Kolkata,Kalighat Temple,Religious,Cheap,4.8,One of the 51 Shakti Peethas - a massive pilgrimage center.,Rosogolla
+West Bengal,Mayapur,ISKCON Chandrodaya Temple,Religious,Cheap,4.9,The global headquarters of ISKCON - featuring a massive new dome.,Vegetarian Prasadam
+West Bengal,South 24 Pgs,Sunderbans National Park,Nature,Expensive,5.0,UNESCO site; the world's largest mangrove forest and home to Royal Bengal Tigers.,Crab Curry
+West Bengal,Darjeeling,Tiger Hill,Nature,Mid-range,4.9,The best spot in India to watch the sunrise hit Mount Kanchenjunga.,Darjeeling Tea
+West Bengal,Darjeeling,Happy Valley Tea Estate,Nature,Cheap,4.8,Stunning rolling tea gardens offering factory tours and tastings.,Churpi / Momos
+West Bengal,Kolkata,Botanical Gardens,Nature,Cheap,4.7,Home to the Great Banyan Tree - the largest tree canopy in the world.,Jhal Muri
+West Bengal,Jalpaiguri,Gorumara National Park,Nature,Mid-range,4.8,Famous Dooars forest reserve known for the Indian rhinoceros.,Momos / Thukpa
+West Bengal,Namkhana,Bakkhali Beach,Nature,Cheap,4.7,Serene - crescent-shaped - uncrowded white sand beach.,Fish Fry
+West Bengal,Purulia,Garh Panchkot,Nature,Mid-range,4.7,Lush green hill ruins perfect for a nature-filled weekend getaway.,Posto (Poppy Seeds)
+West Bengal,Kolkata,Victoria Memorial,Heritage,Cheap,5.0,A majestic - sprawling white marble monument from the British era.,Phuchka
+West Bengal,Kolkata,Howrah Bridge,Heritage,Cheap,4.9,The iconic cantilever bridge and the busiest in the world.,Kati Roll
+West Bengal,Darjeeling,Darjeeling Himalayan Railway,Heritage,Mid-range,4.9,UNESCO site; the legendary narrow-gauge mountain Toy Train.,Thukpa
+West Bengal,Bishnupur,Terracotta Temples,Heritage,Cheap,4.8,17th-century temples completely covered in intricate burnt-clay artwork.,Posto Chicken
+West Bengal,Murshidabad,Hazarduari Palace,Heritage,Cheap,4.8,The Palace of a Thousand Doors - housing a massive antique museum.,Mutton Biryani
+West Bengal,Bolpur,Santiniketan,Heritage,Mid-range,4.9,UNESCO site; university town founded by Rabindranath Tagore.,Bengali Thali
+West Bengal,Kolkata,Peter Cat,Food,Expensive,4.9,Legendary Park Street restaurant famous for its Chelo Kebabs.,Chelo Kebab
+West Bengal,Kolkata,Arsalan,Food,Mid-range,4.8,The absolute benchmark for Kolkata-style biryani with the famous potato.,Mutton Biryani
+West Bengal,Kolkata,Flurys,Food,Expensive,4.8,Iconic Swiss tearoom operating since 1927 on Park Street.,Rum Balls / Pastry
+West Bengal,Kolkata,Kusum Rolls,Food,Cheap,4.8,The best - crispiest - and juiciest Kathi Rolls on Park Street.,Egg Mutton Roll
+West Bengal,Kolkata,Balaram Mullick & Radharaman,Food,Mid-range,4.9,Over 130 years old - serving the ultimate Bengali sweets.,Baked Rosogolla
